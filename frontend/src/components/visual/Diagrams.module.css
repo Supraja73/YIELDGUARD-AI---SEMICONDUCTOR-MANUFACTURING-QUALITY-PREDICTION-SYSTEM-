@@ -1,0 +1,14 @@
+.svg { display: block; width: 100%; height: auto; max-height: 20rem; }
+.outline { fill: var(--yg-raised); stroke: var(--yg-line-strong); }
+.cell { fill: none; stroke: var(--yg-line-strong); stroke-width: 1; }
+.zone { fill: none; stroke: var(--yg-teal); stroke-opacity: 0.55; stroke-dasharray: 3 4; }
+.label { fill: var(--yg-text-faint); font-family: var(--yg-font-mono); font-size: 9px; }
+.note { fill: var(--yg-text-muted); font-family: var(--yg-font-sans); font-size: 12px; }
+.window { fill: var(--yg-blue); fill-opacity: 0.09; stroke: var(--yg-blue); stroke-opacity: 0.5; stroke-dasharray: 3 3; }
+.baseline { stroke: var(--yg-line); }
+.trace { fill: none; stroke: var(--yg-teal); stroke-width: 1.3; stroke-linejoin: round; }
+.axis { stroke: var(--yg-line-strong); }
+.emptyBar { fill: none; stroke: var(--yg-text-faint); stroke-dasharray: 3 3; }
+.frame { fill: none; stroke: var(--yg-line-strong); }
+.grid { stroke: var(--yg-line); }
+.chance { stroke: var(--yg-text-faint); stroke-dasharray: 4 4; }

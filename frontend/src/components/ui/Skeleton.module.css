@@ -1,0 +1,3 @@
+.root { display: block; border-radius: var(--yg-radius-xs); background: linear-gradient(90deg, var(--yg-raised) 0%, var(--yg-overlay) 50%, var(--yg-raised) 100%); background-size: 200% 100%; animation: sweep 1.4s linear infinite; }
+@keyframes sweep { to { background-position: -200% 0; } }
+@media (prefers-reduced-motion: reduce) { .root { animation: none; background: var(--yg-raised); } }

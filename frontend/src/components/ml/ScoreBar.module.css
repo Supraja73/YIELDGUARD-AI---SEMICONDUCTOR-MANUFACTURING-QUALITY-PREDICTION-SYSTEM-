@@ -1,0 +1,6 @@
+.root { display: grid; gap: var(--yg-space-1); }
+.track { position: relative; height: 10px; background: var(--yg-raised); border: var(--yg-border-strong); border-radius: var(--yg-radius-xs); }
+.fill { height: 100%; background: var(--yg-blue); transition: width var(--yg-dur-slow) var(--yg-ease); }
+.over { background: var(--yg-warn); }
+.tick { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--yg-text); }
+.scale { display: flex; justify-content: space-between; font-family: var(--yg-font-mono); font-size: 0.6875rem; color: var(--yg-text-faint); }

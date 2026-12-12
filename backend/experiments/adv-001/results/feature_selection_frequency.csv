@@ -1,0 +1,1771 @@
+selector,feature,selected_folds,total_folds,selection_frequency
+ANOVA,feature_060,15,15,1.0
+ANOVA,feature_065,15,15,1.0
+ANOVA,feature_104,15,15,1.0
+ANOVA,feature_123,15,15,1.0
+ANOVA,feature_126,15,15,1.0
+ANOVA,feature_130,15,15,1.0
+ANOVA,feature_317,15,15,1.0
+ANOVA,feature_349,15,15,1.0
+ANOVA,feature_511,15,15,1.0
+ANOVA,feature_022,14,15,0.9333
+ANOVA,feature_029,14,15,0.9333
+ANOVA,feature_101,14,15,0.9333
+ANOVA,feature_125,14,15,0.9333
+ANOVA,feature_128,14,15,0.9333
+ANOVA,feature_432,14,15,0.9333
+ANOVA,feature_131,13,15,0.8667
+ANOVA,feature_431,13,15,0.8667
+ANOVA,feature_096,12,15,0.8
+ANOVA,feature_181,12,15,0.8
+ANOVA,feature_214,12,15,0.8
+ANOVA,feature_352,12,15,0.8
+ANOVA,feature_435,12,15,0.8
+ANOVA,feature_436,12,15,0.8
+ANOVA,feature_437,12,15,0.8
+ANOVA,feature_015,11,15,0.7333
+ANOVA,feature_299,11,15,0.7333
+ANOVA,feature_453,11,15,0.7333
+ANOVA,feature_552,11,15,0.7333
+ANOVA,feature_555,11,15,0.7333
+ANOVA,feature_558,11,15,0.7333
+ANOVA,feature_066,10,15,0.6667
+ANOVA,feature_115,10,15,0.6667
+ANOVA,feature_161,10,15,0.6667
+ANOVA,feature_211,10,15,0.6667
+ANOVA,feature_248,10,15,0.6667
+ANOVA,feature_250,10,15,0.6667
+ANOVA,feature_296,10,15,0.6667
+ANOVA,feature_366,10,15,0.6667
+ANOVA,feature_388,10,15,0.6667
+ANOVA,feature_064,9,15,0.6
+ANOVA,feature_100,9,15,0.6
+ANOVA,feature_105,9,15,0.6
+ANOVA,feature_122,9,15,0.6
+ANOVA,feature_164,9,15,0.6
+ANOVA,feature_472,9,15,0.6
+ANOVA,feature_069,8,15,0.5333
+ANOVA,feature_124,8,15,0.5333
+ANOVA,feature_184,8,15,0.5333
+ANOVA,feature_198,8,15,0.5333
+ANOVA,feature_200,8,15,0.5333
+ANOVA,feature_201,8,15,0.5333
+ANOVA,feature_456,8,15,0.5333
+ANOVA,feature_023,7,15,0.4667
+ANOVA,feature_197,7,15,0.4667
+ANOVA,feature_282,7,15,0.4667
+ANOVA,feature_338,7,15,0.4667
+ANOVA,feature_424,7,15,0.4667
+ANOVA,feature_470,7,15,0.4667
+ANOVA,feature_520,7,15,0.4667
+ANOVA,feature_071,6,15,0.4
+ANOVA,feature_112,6,15,0.4
+ANOVA,feature_139,6,15,0.4
+ANOVA,feature_176,6,15,0.4
+ANOVA,feature_320,6,15,0.4
+ANOVA,feature_434,6,15,0.4
+ANOVA,feature_478,6,15,0.4
+ANOVA,feature_512,6,15,0.4
+ANOVA,feature_027,5,15,0.3333
+ANOVA,feature_057,5,15,0.3333
+ANOVA,feature_076,5,15,0.3333
+ANOVA,feature_080,5,15,0.3333
+ANOVA,feature_147,5,15,0.3333
+ANOVA,feature_206,5,15,0.3333
+ANOVA,feature_334,5,15,0.3333
+ANOVA,feature_412,5,15,0.3333
+ANOVA,feature_438,5,15,0.3333
+ANOVA,feature_447,5,15,0.3333
+ANOVA,feature_461,5,15,0.3333
+ANOVA,feature_032,4,15,0.2667
+ANOVA,feature_116,4,15,0.2667
+ANOVA,feature_160,4,15,0.2667
+ANOVA,feature_165,4,15,0.2667
+ANOVA,feature_228,4,15,0.2667
+ANOVA,feature_295,4,15,0.2667
+ANOVA,feature_337,4,15,0.2667
+ANOVA,feature_489,4,15,0.2667
+ANOVA,feature_500,4,15,0.2667
+ANOVA,feature_551,4,15,0.2667
+ANOVA,feature_588,4,15,0.2667
+ANOVA,feature_079,3,15,0.2
+ANOVA,feature_103,3,15,0.2
+ANOVA,feature_127,3,15,0.2
+ANOVA,feature_166,3,15,0.2
+ANOVA,feature_300,3,15,0.2
+ANOVA,feature_301,3,15,0.2
+ANOVA,feature_333,3,15,0.2
+ANOVA,feature_336,3,15,0.2
+ANOVA,feature_342,3,15,0.2
+ANOVA,feature_557,3,15,0.2
+ANOVA,feature_039,2,15,0.1333
+ANOVA,feature_067,2,15,0.1333
+ANOVA,feature_068,2,15,0.1333
+ANOVA,feature_090,2,15,0.1333
+ANOVA,feature_134,2,15,0.1333
+ANOVA,feature_153,2,15,0.1333
+ANOVA,feature_171,2,15,0.1333
+ANOVA,feature_196,2,15,0.1333
+ANOVA,feature_209,2,15,0.1333
+ANOVA,feature_271,2,15,0.1333
+ANOVA,feature_288,2,15,0.1333
+ANOVA,feature_311,2,15,0.1333
+ANOVA,feature_345,2,15,0.1333
+ANOVA,feature_361,2,15,0.1333
+ANOVA,feature_468,2,15,0.1333
+ANOVA,feature_548,2,15,0.1333
+ANOVA,feature_563,2,15,0.1333
+ANOVA,feature_589,2,15,0.1333
+ANOVA,feature_011,1,15,0.0667
+ANOVA,feature_021,1,15,0.0667
+ANOVA,feature_024,1,15,0.0667
+ANOVA,feature_038,1,15,0.0667
+ANOVA,feature_041,1,15,0.0667
+ANOVA,feature_059,1,15,0.0667
+ANOVA,feature_082,1,15,0.0667
+ANOVA,feature_087,1,15,0.0667
+ANOVA,feature_088,1,15,0.0667
+ANOVA,feature_118,1,15,0.0667
+ANOVA,feature_144,1,15,0.0667
+ANOVA,feature_167,1,15,0.0667
+ANOVA,feature_173,1,15,0.0667
+ANOVA,feature_175,1,15,0.0667
+ANOVA,feature_199,1,15,0.0667
+ANOVA,feature_204,1,15,0.0667
+ANOVA,feature_208,1,15,0.0667
+ANOVA,feature_217,1,15,0.0667
+ANOVA,feature_240,1,15,0.0667
+ANOVA,feature_281,1,15,0.0667
+ANOVA,feature_302,1,15,0.0667
+ANOVA,feature_332,1,15,0.0667
+ANOVA,feature_335,1,15,0.0667
+ANOVA,feature_340,1,15,0.0667
+ANOVA,feature_344,1,15,0.0667
+ANOVA,feature_378,1,15,0.0667
+ANOVA,feature_418,1,15,0.0667
+ANOVA,feature_426,1,15,0.0667
+ANOVA,feature_442,1,15,0.0667
+ANOVA,feature_444,1,15,0.0667
+ANOVA,feature_471,1,15,0.0667
+ANOVA,feature_476,1,15,0.0667
+ANOVA,feature_480,1,15,0.0667
+ANOVA,feature_485,1,15,0.0667
+ANOVA,feature_495,1,15,0.0667
+ANOVA,feature_522,1,15,0.0667
+ANOVA,feature_542,1,15,0.0667
+ANOVA,feature_554,1,15,0.0667
+ANOVA,feature_560,1,15,0.0667
+ANOVA,feature_561,1,15,0.0667
+ANOVA,feature_562,1,15,0.0667
+ANOVA,feature_572,1,15,0.0667
+ANOVA,feature_585,1,15,0.0667
+ANOVA,feature_001,0,15,0.0
+ANOVA,feature_002,0,15,0.0
+ANOVA,feature_003,0,15,0.0
+ANOVA,feature_004,0,15,0.0
+ANOVA,feature_005,0,15,0.0
+ANOVA,feature_006,0,15,0.0
+ANOVA,feature_007,0,15,0.0
+ANOVA,feature_008,0,15,0.0
+ANOVA,feature_009,0,15,0.0
+ANOVA,feature_010,0,15,0.0
+ANOVA,feature_012,0,15,0.0
+ANOVA,feature_013,0,15,0.0
+ANOVA,feature_014,0,15,0.0
+ANOVA,feature_016,0,15,0.0
+ANOVA,feature_017,0,15,0.0
+ANOVA,feature_018,0,15,0.0
+ANOVA,feature_019,0,15,0.0
+ANOVA,feature_020,0,15,0.0
+ANOVA,feature_025,0,15,0.0
+ANOVA,feature_026,0,15,0.0
+ANOVA,feature_028,0,15,0.0
+ANOVA,feature_030,0,15,0.0
+ANOVA,feature_031,0,15,0.0
+ANOVA,feature_033,0,15,0.0
+ANOVA,feature_034,0,15,0.0
+ANOVA,feature_035,0,15,0.0
+ANOVA,feature_036,0,15,0.0
+ANOVA,feature_037,0,15,0.0
+ANOVA,feature_040,0,15,0.0
+ANOVA,feature_042,0,15,0.0
+ANOVA,feature_043,0,15,0.0
+ANOVA,feature_044,0,15,0.0
+ANOVA,feature_045,0,15,0.0
+ANOVA,feature_046,0,15,0.0
+ANOVA,feature_047,0,15,0.0
+ANOVA,feature_048,0,15,0.0
+ANOVA,feature_049,0,15,0.0
+ANOVA,feature_050,0,15,0.0
+ANOVA,feature_051,0,15,0.0
+ANOVA,feature_052,0,15,0.0
+ANOVA,feature_053,0,15,0.0
+ANOVA,feature_054,0,15,0.0
+ANOVA,feature_055,0,15,0.0
+ANOVA,feature_056,0,15,0.0
+ANOVA,feature_058,0,15,0.0
+ANOVA,feature_061,0,15,0.0
+ANOVA,feature_062,0,15,0.0
+ANOVA,feature_063,0,15,0.0
+ANOVA,feature_070,0,15,0.0
+ANOVA,feature_072,0,15,0.0
+ANOVA,feature_073,0,15,0.0
+ANOVA,feature_074,0,15,0.0
+ANOVA,feature_075,0,15,0.0
+ANOVA,feature_077,0,15,0.0
+ANOVA,feature_078,0,15,0.0
+ANOVA,feature_081,0,15,0.0
+ANOVA,feature_083,0,15,0.0
+ANOVA,feature_084,0,15,0.0
+ANOVA,feature_085,0,15,0.0
+ANOVA,feature_086,0,15,0.0
+ANOVA,feature_089,0,15,0.0
+ANOVA,feature_091,0,15,0.0
+ANOVA,feature_092,0,15,0.0
+ANOVA,feature_093,0,15,0.0
+ANOVA,feature_094,0,15,0.0
+ANOVA,feature_095,0,15,0.0
+ANOVA,feature_097,0,15,0.0
+ANOVA,feature_098,0,15,0.0
+ANOVA,feature_099,0,15,0.0
+ANOVA,feature_102,0,15,0.0
+ANOVA,feature_106,0,15,0.0
+ANOVA,feature_107,0,15,0.0
+ANOVA,feature_108,0,15,0.0
+ANOVA,feature_109,0,15,0.0
+ANOVA,feature_110,0,15,0.0
+ANOVA,feature_111,0,15,0.0
+ANOVA,feature_113,0,15,0.0
+ANOVA,feature_114,0,15,0.0
+ANOVA,feature_117,0,15,0.0
+ANOVA,feature_119,0,15,0.0
+ANOVA,feature_120,0,15,0.0
+ANOVA,feature_121,0,15,0.0
+ANOVA,feature_129,0,15,0.0
+ANOVA,feature_132,0,15,0.0
+ANOVA,feature_133,0,15,0.0
+ANOVA,feature_135,0,15,0.0
+ANOVA,feature_136,0,15,0.0
+ANOVA,feature_137,0,15,0.0
+ANOVA,feature_138,0,15,0.0
+ANOVA,feature_140,0,15,0.0
+ANOVA,feature_141,0,15,0.0
+ANOVA,feature_142,0,15,0.0
+ANOVA,feature_143,0,15,0.0
+ANOVA,feature_145,0,15,0.0
+ANOVA,feature_146,0,15,0.0
+ANOVA,feature_148,0,15,0.0
+ANOVA,feature_149,0,15,0.0
+ANOVA,feature_150,0,15,0.0
+ANOVA,feature_151,0,15,0.0
+ANOVA,feature_152,0,15,0.0
+ANOVA,feature_154,0,15,0.0
+ANOVA,feature_155,0,15,0.0
+ANOVA,feature_156,0,15,0.0
+ANOVA,feature_157,0,15,0.0
+ANOVA,feature_158,0,15,0.0
+ANOVA,feature_159,0,15,0.0
+ANOVA,feature_162,0,15,0.0
+ANOVA,feature_163,0,15,0.0
+ANOVA,feature_168,0,15,0.0
+ANOVA,feature_169,0,15,0.0
+ANOVA,feature_170,0,15,0.0
+ANOVA,feature_172,0,15,0.0
+ANOVA,feature_174,0,15,0.0
+ANOVA,feature_177,0,15,0.0
+ANOVA,feature_178,0,15,0.0
+ANOVA,feature_179,0,15,0.0
+ANOVA,feature_180,0,15,0.0
+ANOVA,feature_182,0,15,0.0
+ANOVA,feature_183,0,15,0.0
+ANOVA,feature_185,0,15,0.0
+ANOVA,feature_186,0,15,0.0
+ANOVA,feature_187,0,15,0.0
+ANOVA,feature_188,0,15,0.0
+ANOVA,feature_189,0,15,0.0
+ANOVA,feature_190,0,15,0.0
+ANOVA,feature_191,0,15,0.0
+ANOVA,feature_192,0,15,0.0
+ANOVA,feature_193,0,15,0.0
+ANOVA,feature_194,0,15,0.0
+ANOVA,feature_195,0,15,0.0
+ANOVA,feature_202,0,15,0.0
+ANOVA,feature_203,0,15,0.0
+ANOVA,feature_205,0,15,0.0
+ANOVA,feature_207,0,15,0.0
+ANOVA,feature_210,0,15,0.0
+ANOVA,feature_212,0,15,0.0
+ANOVA,feature_213,0,15,0.0
+ANOVA,feature_215,0,15,0.0
+ANOVA,feature_216,0,15,0.0
+ANOVA,feature_218,0,15,0.0
+ANOVA,feature_219,0,15,0.0
+ANOVA,feature_220,0,15,0.0
+ANOVA,feature_221,0,15,0.0
+ANOVA,feature_222,0,15,0.0
+ANOVA,feature_223,0,15,0.0
+ANOVA,feature_224,0,15,0.0
+ANOVA,feature_225,0,15,0.0
+ANOVA,feature_226,0,15,0.0
+ANOVA,feature_227,0,15,0.0
+ANOVA,feature_229,0,15,0.0
+ANOVA,feature_230,0,15,0.0
+ANOVA,feature_231,0,15,0.0
+ANOVA,feature_232,0,15,0.0
+ANOVA,feature_233,0,15,0.0
+ANOVA,feature_234,0,15,0.0
+ANOVA,feature_235,0,15,0.0
+ANOVA,feature_236,0,15,0.0
+ANOVA,feature_237,0,15,0.0
+ANOVA,feature_238,0,15,0.0
+ANOVA,feature_239,0,15,0.0
+ANOVA,feature_241,0,15,0.0
+ANOVA,feature_242,0,15,0.0
+ANOVA,feature_243,0,15,0.0
+ANOVA,feature_244,0,15,0.0
+ANOVA,feature_245,0,15,0.0
+ANOVA,feature_246,0,15,0.0
+ANOVA,feature_247,0,15,0.0
+ANOVA,feature_249,0,15,0.0
+ANOVA,feature_251,0,15,0.0
+ANOVA,feature_252,0,15,0.0
+ANOVA,feature_253,0,15,0.0
+ANOVA,feature_254,0,15,0.0
+ANOVA,feature_255,0,15,0.0
+ANOVA,feature_256,0,15,0.0
+ANOVA,feature_257,0,15,0.0
+ANOVA,feature_258,0,15,0.0
+ANOVA,feature_259,0,15,0.0
+ANOVA,feature_260,0,15,0.0
+ANOVA,feature_261,0,15,0.0
+ANOVA,feature_262,0,15,0.0
+ANOVA,feature_263,0,15,0.0
+ANOVA,feature_264,0,15,0.0
+ANOVA,feature_265,0,15,0.0
+ANOVA,feature_266,0,15,0.0
+ANOVA,feature_267,0,15,0.0
+ANOVA,feature_268,0,15,0.0
+ANOVA,feature_269,0,15,0.0
+ANOVA,feature_270,0,15,0.0
+ANOVA,feature_272,0,15,0.0
+ANOVA,feature_273,0,15,0.0
+ANOVA,feature_274,0,15,0.0
+ANOVA,feature_275,0,15,0.0
+ANOVA,feature_276,0,15,0.0
+ANOVA,feature_277,0,15,0.0
+ANOVA,feature_278,0,15,0.0
+ANOVA,feature_279,0,15,0.0
+ANOVA,feature_280,0,15,0.0
+ANOVA,feature_283,0,15,0.0
+ANOVA,feature_284,0,15,0.0
+ANOVA,feature_285,0,15,0.0
+ANOVA,feature_286,0,15,0.0
+ANOVA,feature_287,0,15,0.0
+ANOVA,feature_289,0,15,0.0
+ANOVA,feature_290,0,15,0.0
+ANOVA,feature_291,0,15,0.0
+ANOVA,feature_292,0,15,0.0
+ANOVA,feature_293,0,15,0.0
+ANOVA,feature_294,0,15,0.0
+ANOVA,feature_297,0,15,0.0
+ANOVA,feature_298,0,15,0.0
+ANOVA,feature_303,0,15,0.0
+ANOVA,feature_304,0,15,0.0
+ANOVA,feature_305,0,15,0.0
+ANOVA,feature_306,0,15,0.0
+ANOVA,feature_307,0,15,0.0
+ANOVA,feature_308,0,15,0.0
+ANOVA,feature_309,0,15,0.0
+ANOVA,feature_310,0,15,0.0
+ANOVA,feature_312,0,15,0.0
+ANOVA,feature_313,0,15,0.0
+ANOVA,feature_314,0,15,0.0
+ANOVA,feature_315,0,15,0.0
+ANOVA,feature_316,0,15,0.0
+ANOVA,feature_318,0,15,0.0
+ANOVA,feature_319,0,15,0.0
+ANOVA,feature_321,0,15,0.0
+ANOVA,feature_322,0,15,0.0
+ANOVA,feature_323,0,15,0.0
+ANOVA,feature_324,0,15,0.0
+ANOVA,feature_325,0,15,0.0
+ANOVA,feature_326,0,15,0.0
+ANOVA,feature_327,0,15,0.0
+ANOVA,feature_328,0,15,0.0
+ANOVA,feature_329,0,15,0.0
+ANOVA,feature_330,0,15,0.0
+ANOVA,feature_331,0,15,0.0
+ANOVA,feature_339,0,15,0.0
+ANOVA,feature_341,0,15,0.0
+ANOVA,feature_343,0,15,0.0
+ANOVA,feature_346,0,15,0.0
+ANOVA,feature_347,0,15,0.0
+ANOVA,feature_348,0,15,0.0
+ANOVA,feature_350,0,15,0.0
+ANOVA,feature_351,0,15,0.0
+ANOVA,feature_353,0,15,0.0
+ANOVA,feature_354,0,15,0.0
+ANOVA,feature_355,0,15,0.0
+ANOVA,feature_356,0,15,0.0
+ANOVA,feature_357,0,15,0.0
+ANOVA,feature_358,0,15,0.0
+ANOVA,feature_359,0,15,0.0
+ANOVA,feature_360,0,15,0.0
+ANOVA,feature_362,0,15,0.0
+ANOVA,feature_363,0,15,0.0
+ANOVA,feature_364,0,15,0.0
+ANOVA,feature_365,0,15,0.0
+ANOVA,feature_367,0,15,0.0
+ANOVA,feature_368,0,15,0.0
+ANOVA,feature_369,0,15,0.0
+ANOVA,feature_370,0,15,0.0
+ANOVA,feature_371,0,15,0.0
+ANOVA,feature_372,0,15,0.0
+ANOVA,feature_373,0,15,0.0
+ANOVA,feature_374,0,15,0.0
+ANOVA,feature_375,0,15,0.0
+ANOVA,feature_376,0,15,0.0
+ANOVA,feature_377,0,15,0.0
+ANOVA,feature_379,0,15,0.0
+ANOVA,feature_380,0,15,0.0
+ANOVA,feature_381,0,15,0.0
+ANOVA,feature_382,0,15,0.0
+ANOVA,feature_383,0,15,0.0
+ANOVA,feature_384,0,15,0.0
+ANOVA,feature_385,0,15,0.0
+ANOVA,feature_386,0,15,0.0
+ANOVA,feature_387,0,15,0.0
+ANOVA,feature_389,0,15,0.0
+ANOVA,feature_390,0,15,0.0
+ANOVA,feature_391,0,15,0.0
+ANOVA,feature_392,0,15,0.0
+ANOVA,feature_393,0,15,0.0
+ANOVA,feature_394,0,15,0.0
+ANOVA,feature_395,0,15,0.0
+ANOVA,feature_396,0,15,0.0
+ANOVA,feature_397,0,15,0.0
+ANOVA,feature_398,0,15,0.0
+ANOVA,feature_399,0,15,0.0
+ANOVA,feature_400,0,15,0.0
+ANOVA,feature_401,0,15,0.0
+ANOVA,feature_402,0,15,0.0
+ANOVA,feature_403,0,15,0.0
+ANOVA,feature_404,0,15,0.0
+ANOVA,feature_405,0,15,0.0
+ANOVA,feature_406,0,15,0.0
+ANOVA,feature_407,0,15,0.0
+ANOVA,feature_408,0,15,0.0
+ANOVA,feature_409,0,15,0.0
+ANOVA,feature_410,0,15,0.0
+ANOVA,feature_411,0,15,0.0
+ANOVA,feature_413,0,15,0.0
+ANOVA,feature_414,0,15,0.0
+ANOVA,feature_415,0,15,0.0
+ANOVA,feature_416,0,15,0.0
+ANOVA,feature_417,0,15,0.0
+ANOVA,feature_419,0,15,0.0
+ANOVA,feature_420,0,15,0.0
+ANOVA,feature_421,0,15,0.0
+ANOVA,feature_422,0,15,0.0
+ANOVA,feature_423,0,15,0.0
+ANOVA,feature_425,0,15,0.0
+ANOVA,feature_427,0,15,0.0
+ANOVA,feature_428,0,15,0.0
+ANOVA,feature_429,0,15,0.0
+ANOVA,feature_430,0,15,0.0
+ANOVA,feature_433,0,15,0.0
+ANOVA,feature_439,0,15,0.0
+ANOVA,feature_440,0,15,0.0
+ANOVA,feature_441,0,15,0.0
+ANOVA,feature_443,0,15,0.0
+ANOVA,feature_445,0,15,0.0
+ANOVA,feature_446,0,15,0.0
+ANOVA,feature_448,0,15,0.0
+ANOVA,feature_449,0,15,0.0
+ANOVA,feature_450,0,15,0.0
+ANOVA,feature_451,0,15,0.0
+ANOVA,feature_452,0,15,0.0
+ANOVA,feature_454,0,15,0.0
+ANOVA,feature_455,0,15,0.0
+ANOVA,feature_457,0,15,0.0
+ANOVA,feature_458,0,15,0.0
+ANOVA,feature_459,0,15,0.0
+ANOVA,feature_460,0,15,0.0
+ANOVA,feature_462,0,15,0.0
+ANOVA,feature_463,0,15,0.0
+ANOVA,feature_464,0,15,0.0
+ANOVA,feature_465,0,15,0.0
+ANOVA,feature_466,0,15,0.0
+ANOVA,feature_467,0,15,0.0
+ANOVA,feature_469,0,15,0.0
+ANOVA,feature_473,0,15,0.0
+ANOVA,feature_474,0,15,0.0
+ANOVA,feature_475,0,15,0.0
+ANOVA,feature_477,0,15,0.0
+ANOVA,feature_479,0,15,0.0
+ANOVA,feature_481,0,15,0.0
+ANOVA,feature_482,0,15,0.0
+ANOVA,feature_483,0,15,0.0
+ANOVA,feature_484,0,15,0.0
+ANOVA,feature_486,0,15,0.0
+ANOVA,feature_487,0,15,0.0
+ANOVA,feature_488,0,15,0.0
+ANOVA,feature_490,0,15,0.0
+ANOVA,feature_491,0,15,0.0
+ANOVA,feature_492,0,15,0.0
+ANOVA,feature_493,0,15,0.0
+ANOVA,feature_494,0,15,0.0
+ANOVA,feature_496,0,15,0.0
+ANOVA,feature_497,0,15,0.0
+ANOVA,feature_498,0,15,0.0
+ANOVA,feature_499,0,15,0.0
+ANOVA,feature_501,0,15,0.0
+ANOVA,feature_502,0,15,0.0
+ANOVA,feature_503,0,15,0.0
+ANOVA,feature_504,0,15,0.0
+ANOVA,feature_505,0,15,0.0
+ANOVA,feature_506,0,15,0.0
+ANOVA,feature_507,0,15,0.0
+ANOVA,feature_508,0,15,0.0
+ANOVA,feature_509,0,15,0.0
+ANOVA,feature_510,0,15,0.0
+ANOVA,feature_513,0,15,0.0
+ANOVA,feature_514,0,15,0.0
+ANOVA,feature_515,0,15,0.0
+ANOVA,feature_516,0,15,0.0
+ANOVA,feature_517,0,15,0.0
+ANOVA,feature_518,0,15,0.0
+ANOVA,feature_519,0,15,0.0
+ANOVA,feature_521,0,15,0.0
+ANOVA,feature_523,0,15,0.0
+ANOVA,feature_524,0,15,0.0
+ANOVA,feature_525,0,15,0.0
+ANOVA,feature_526,0,15,0.0
+ANOVA,feature_527,0,15,0.0
+ANOVA,feature_528,0,15,0.0
+ANOVA,feature_529,0,15,0.0
+ANOVA,feature_530,0,15,0.0
+ANOVA,feature_531,0,15,0.0
+ANOVA,feature_532,0,15,0.0
+ANOVA,feature_533,0,15,0.0
+ANOVA,feature_534,0,15,0.0
+ANOVA,feature_535,0,15,0.0
+ANOVA,feature_536,0,15,0.0
+ANOVA,feature_537,0,15,0.0
+ANOVA,feature_538,0,15,0.0
+ANOVA,feature_539,0,15,0.0
+ANOVA,feature_540,0,15,0.0
+ANOVA,feature_541,0,15,0.0
+ANOVA,feature_543,0,15,0.0
+ANOVA,feature_544,0,15,0.0
+ANOVA,feature_545,0,15,0.0
+ANOVA,feature_546,0,15,0.0
+ANOVA,feature_547,0,15,0.0
+ANOVA,feature_549,0,15,0.0
+ANOVA,feature_550,0,15,0.0
+ANOVA,feature_553,0,15,0.0
+ANOVA,feature_556,0,15,0.0
+ANOVA,feature_559,0,15,0.0
+ANOVA,feature_564,0,15,0.0
+ANOVA,feature_565,0,15,0.0
+ANOVA,feature_566,0,15,0.0
+ANOVA,feature_567,0,15,0.0
+ANOVA,feature_568,0,15,0.0
+ANOVA,feature_569,0,15,0.0
+ANOVA,feature_570,0,15,0.0
+ANOVA,feature_571,0,15,0.0
+ANOVA,feature_573,0,15,0.0
+ANOVA,feature_574,0,15,0.0
+ANOVA,feature_575,0,15,0.0
+ANOVA,feature_576,0,15,0.0
+ANOVA,feature_577,0,15,0.0
+ANOVA,feature_578,0,15,0.0
+ANOVA,feature_579,0,15,0.0
+ANOVA,feature_580,0,15,0.0
+ANOVA,feature_581,0,15,0.0
+ANOVA,feature_582,0,15,0.0
+ANOVA,feature_583,0,15,0.0
+ANOVA,feature_584,0,15,0.0
+ANOVA,feature_586,0,15,0.0
+ANOVA,feature_587,0,15,0.0
+ANOVA,feature_590,0,15,0.0
+Mutual Information,feature_131,15,15,1.0
+Mutual Information,feature_268,15,15,1.0
+Mutual Information,feature_332,15,15,1.0
+Mutual Information,feature_414,15,15,1.0
+Mutual Information,feature_578,15,15,1.0
+Mutual Information,feature_042,14,15,0.9333
+Mutual Information,feature_126,14,15,0.9333
+Mutual Information,feature_406,14,15,0.9333
+Mutual Information,feature_478,14,15,0.9333
+Mutual Information,feature_574,14,15,0.9333
+Mutual Information,feature_104,13,15,0.8667
+Mutual Information,feature_123,13,15,0.8667
+Mutual Information,feature_490,13,15,0.8667
+Mutual Information,feature_571,13,15,0.8667
+Mutual Information,feature_040,12,15,0.8
+Mutual Information,feature_092,12,15,0.8
+Mutual Information,feature_248,12,15,0.8
+Mutual Information,feature_520,12,15,0.8
+Mutual Information,feature_572,12,15,0.8
+Mutual Information,feature_071,11,15,0.7333
+Mutual Information,feature_127,11,15,0.7333
+Mutual Information,feature_575,11,15,0.7333
+Mutual Information,feature_034,10,15,0.6667
+Mutual Information,feature_133,10,15,0.6667
+Mutual Information,feature_134,10,15,0.6667
+Mutual Information,feature_270,10,15,0.6667
+Mutual Information,feature_416,10,15,0.6667
+Mutual Information,feature_196,9,15,0.6
+Mutual Information,feature_289,9,15,0.6
+Mutual Information,feature_290,9,15,0.6
+Mutual Information,feature_124,8,15,0.5333
+Mutual Information,feature_130,8,15,0.5333
+Mutual Information,feature_139,8,15,0.5333
+Mutual Information,feature_563,8,15,0.5333
+Mutual Information,feature_003,7,15,0.4667
+Mutual Information,feature_004,7,15,0.4667
+Mutual Information,feature_007,7,15,0.4667
+Mutual Information,feature_015,7,15,0.4667
+Mutual Information,feature_064,7,15,0.4667
+Mutual Information,feature_173,7,15,0.4667
+Mutual Information,feature_175,7,15,0.4667
+Mutual Information,feature_306,7,15,0.4667
+Mutual Information,feature_340,7,15,0.4667
+Mutual Information,feature_413,7,15,0.4667
+Mutual Information,feature_453,7,15,0.4667
+Mutual Information,feature_576,7,15,0.4667
+Mutual Information,feature_088,6,15,0.4
+Mutual Information,feature_129,6,15,0.4
+Mutual Information,feature_135,6,15,0.4
+Mutual Information,feature_291,6,15,0.4
+Mutual Information,feature_312,6,15,0.4
+Mutual Information,feature_412,6,15,0.4
+Mutual Information,feature_496,6,15,0.4
+Mutual Information,feature_501,6,15,0.4
+Mutual Information,feature_010,5,15,0.3333
+Mutual Information,feature_038,5,15,0.3333
+Mutual Information,feature_065,5,15,0.3333
+Mutual Information,feature_154,5,15,0.3333
+Mutual Information,feature_178,5,15,0.3333
+Mutual Information,feature_183,5,15,0.3333
+Mutual Information,feature_271,5,15,0.3333
+Mutual Information,feature_417,5,15,0.3333
+Mutual Information,feature_429,5,15,0.3333
+Mutual Information,feature_517,5,15,0.3333
+Mutual Information,feature_540,5,15,0.3333
+Mutual Information,feature_573,5,15,0.3333
+Mutual Information,feature_577,5,15,0.3333
+Mutual Information,feature_018,4,15,0.2667
+Mutual Information,feature_028,4,15,0.2667
+Mutual Information,feature_035,4,15,0.2667
+Mutual Information,feature_037,4,15,0.2667
+Mutual Information,feature_039,4,15,0.2667
+Mutual Information,feature_143,4,15,0.2667
+Mutual Information,feature_281,4,15,0.2667
+Mutual Information,feature_283,4,15,0.2667
+Mutual Information,feature_309,4,15,0.2667
+Mutual Information,feature_313,4,15,0.2667
+Mutual Information,feature_352,4,15,0.2667
+Mutual Information,feature_427,4,15,0.2667
+Mutual Information,feature_444,4,15,0.2667
+Mutual Information,feature_445,4,15,0.2667
+Mutual Information,feature_468,4,15,0.2667
+Mutual Information,feature_541,4,15,0.2667
+Mutual Information,feature_546,4,15,0.2667
+Mutual Information,feature_564,4,15,0.2667
+Mutual Information,feature_587,4,15,0.2667
+Mutual Information,feature_044,3,15,0.2
+Mutual Information,feature_049,3,15,0.2
+Mutual Information,feature_055,3,15,0.2
+Mutual Information,feature_059,3,15,0.2
+Mutual Information,feature_066,3,15,0.2
+Mutual Information,feature_085,3,15,0.2
+Mutual Information,feature_102,3,15,0.2
+Mutual Information,feature_112,3,15,0.2
+Mutual Information,feature_128,3,15,0.2
+Mutual Information,feature_140,3,15,0.2
+Mutual Information,feature_141,3,15,0.2
+Mutual Information,feature_156,3,15,0.2
+Mutual Information,feature_206,3,15,0.2
+Mutual Information,feature_226,3,15,0.2
+Mutual Information,feature_251,3,15,0.2
+Mutual Information,feature_269,3,15,0.2
+Mutual Information,feature_275,3,15,0.2
+Mutual Information,feature_324,3,15,0.2
+Mutual Information,feature_348,3,15,0.2
+Mutual Information,feature_407,3,15,0.2
+Mutual Information,feature_489,3,15,0.2
+Mutual Information,feature_511,3,15,0.2
+Mutual Information,feature_542,3,15,0.2
+Mutual Information,feature_562,3,15,0.2
+Mutual Information,feature_001,2,15,0.1333
+Mutual Information,feature_022,2,15,0.1333
+Mutual Information,feature_027,2,15,0.1333
+Mutual Information,feature_032,2,15,0.1333
+Mutual Information,feature_052,2,15,0.1333
+Mutual Information,feature_060,2,15,0.1333
+Mutual Information,feature_063,2,15,0.1333
+Mutual Information,feature_083,2,15,0.1333
+Mutual Information,feature_084,2,15,0.1333
+Mutual Information,feature_093,2,15,0.1333
+Mutual Information,feature_095,2,15,0.1333
+Mutual Information,feature_101,2,15,0.1333
+Mutual Information,feature_118,2,15,0.1333
+Mutual Information,feature_125,2,15,0.1333
+Mutual Information,feature_144,2,15,0.1333
+Mutual Information,feature_146,2,15,0.1333
+Mutual Information,feature_161,2,15,0.1333
+Mutual Information,feature_174,2,15,0.1333
+Mutual Information,feature_182,2,15,0.1333
+Mutual Information,feature_213,2,15,0.1333
+Mutual Information,feature_245,2,15,0.1333
+Mutual Information,feature_250,2,15,0.1333
+Mutual Information,feature_278,2,15,0.1333
+Mutual Information,feature_279,2,15,0.1333
+Mutual Information,feature_308,2,15,0.1333
+Mutual Information,feature_311,2,15,0.1333
+Mutual Information,feature_364,2,15,0.1333
+Mutual Information,feature_378,2,15,0.1333
+Mutual Information,feature_385,2,15,0.1333
+Mutual Information,feature_386,2,15,0.1333
+Mutual Information,feature_421,2,15,0.1333
+Mutual Information,feature_426,2,15,0.1333
+Mutual Information,feature_441,2,15,0.1333
+Mutual Information,feature_446,2,15,0.1333
+Mutual Information,feature_479,2,15,0.1333
+Mutual Information,feature_518,2,15,0.1333
+Mutual Information,feature_526,2,15,0.1333
+Mutual Information,feature_543,2,15,0.1333
+Mutual Information,feature_544,2,15,0.1333
+Mutual Information,feature_548,2,15,0.1333
+Mutual Information,feature_552,2,15,0.1333
+Mutual Information,feature_579,2,15,0.1333
+Mutual Information,feature_584,2,15,0.1333
+Mutual Information,feature_589,2,15,0.1333
+Mutual Information,feature_013,1,15,0.0667
+Mutual Information,feature_016,1,15,0.0667
+Mutual Information,feature_026,1,15,0.0667
+Mutual Information,feature_046,1,15,0.0667
+Mutual Information,feature_057,1,15,0.0667
+Mutual Information,feature_058,1,15,0.0667
+Mutual Information,feature_074,1,15,0.0667
+Mutual Information,feature_082,1,15,0.0667
+Mutual Information,feature_111,1,15,0.0667
+Mutual Information,feature_148,1,15,0.0667
+Mutual Information,feature_158,1,15,0.0667
+Mutual Information,feature_159,1,15,0.0667
+Mutual Information,feature_162,1,15,0.0667
+Mutual Information,feature_166,1,15,0.0667
+Mutual Information,feature_172,1,15,0.0667
+Mutual Information,feature_176,1,15,0.0667
+Mutual Information,feature_181,1,15,0.0667
+Mutual Information,feature_184,1,15,0.0667
+Mutual Information,feature_188,1,15,0.0667
+Mutual Information,feature_189,1,15,0.0667
+Mutual Information,feature_201,1,15,0.0667
+Mutual Information,feature_214,1,15,0.0667
+Mutual Information,feature_224,1,15,0.0667
+Mutual Information,feature_246,1,15,0.0667
+Mutual Information,feature_247,1,15,0.0667
+Mutual Information,feature_282,1,15,0.0667
+Mutual Information,feature_293,1,15,0.0667
+Mutual Information,feature_294,1,15,0.0667
+Mutual Information,feature_296,1,15,0.0667
+Mutual Information,feature_299,1,15,0.0667
+Mutual Information,feature_307,1,15,0.0667
+Mutual Information,feature_310,1,15,0.0667
+Mutual Information,feature_317,1,15,0.0667
+Mutual Information,feature_325,1,15,0.0667
+Mutual Information,feature_334,1,15,0.0667
+Mutual Information,feature_335,1,15,0.0667
+Mutual Information,feature_345,1,15,0.0667
+Mutual Information,feature_347,1,15,0.0667
+Mutual Information,feature_349,1,15,0.0667
+Mutual Information,feature_353,1,15,0.0667
+Mutual Information,feature_356,1,15,0.0667
+Mutual Information,feature_358,1,15,0.0667
+Mutual Information,feature_368,1,15,0.0667
+Mutual Information,feature_383,1,15,0.0667
+Mutual Information,feature_387,1,15,0.0667
+Mutual Information,feature_388,1,15,0.0667
+Mutual Information,feature_408,1,15,0.0667
+Mutual Information,feature_418,1,15,0.0667
+Mutual Information,feature_438,1,15,0.0667
+Mutual Information,feature_448,1,15,0.0667
+Mutual Information,feature_449,1,15,0.0667
+Mutual Information,feature_454,1,15,0.0667
+Mutual Information,feature_471,1,15,0.0667
+Mutual Information,feature_485,1,15,0.0667
+Mutual Information,feature_491,1,15,0.0667
+Mutual Information,feature_492,1,15,0.0667
+Mutual Information,feature_498,1,15,0.0667
+Mutual Information,feature_500,1,15,0.0667
+Mutual Information,feature_512,1,15,0.0667
+Mutual Information,feature_519,1,15,0.0667
+Mutual Information,feature_522,1,15,0.0667
+Mutual Information,feature_523,1,15,0.0667
+Mutual Information,feature_556,1,15,0.0667
+Mutual Information,feature_559,1,15,0.0667
+Mutual Information,feature_561,1,15,0.0667
+Mutual Information,feature_569,1,15,0.0667
+Mutual Information,feature_580,1,15,0.0667
+Mutual Information,feature_583,1,15,0.0667
+Mutual Information,feature_002,0,15,0.0
+Mutual Information,feature_005,0,15,0.0
+Mutual Information,feature_006,0,15,0.0
+Mutual Information,feature_008,0,15,0.0
+Mutual Information,feature_009,0,15,0.0
+Mutual Information,feature_011,0,15,0.0
+Mutual Information,feature_012,0,15,0.0
+Mutual Information,feature_014,0,15,0.0
+Mutual Information,feature_017,0,15,0.0
+Mutual Information,feature_019,0,15,0.0
+Mutual Information,feature_020,0,15,0.0
+Mutual Information,feature_021,0,15,0.0
+Mutual Information,feature_023,0,15,0.0
+Mutual Information,feature_024,0,15,0.0
+Mutual Information,feature_025,0,15,0.0
+Mutual Information,feature_029,0,15,0.0
+Mutual Information,feature_030,0,15,0.0
+Mutual Information,feature_031,0,15,0.0
+Mutual Information,feature_033,0,15,0.0
+Mutual Information,feature_036,0,15,0.0
+Mutual Information,feature_041,0,15,0.0
+Mutual Information,feature_043,0,15,0.0
+Mutual Information,feature_045,0,15,0.0
+Mutual Information,feature_047,0,15,0.0
+Mutual Information,feature_048,0,15,0.0
+Mutual Information,feature_050,0,15,0.0
+Mutual Information,feature_051,0,15,0.0
+Mutual Information,feature_053,0,15,0.0
+Mutual Information,feature_054,0,15,0.0
+Mutual Information,feature_056,0,15,0.0
+Mutual Information,feature_061,0,15,0.0
+Mutual Information,feature_062,0,15,0.0
+Mutual Information,feature_067,0,15,0.0
+Mutual Information,feature_068,0,15,0.0
+Mutual Information,feature_069,0,15,0.0
+Mutual Information,feature_070,0,15,0.0
+Mutual Information,feature_072,0,15,0.0
+Mutual Information,feature_073,0,15,0.0
+Mutual Information,feature_075,0,15,0.0
+Mutual Information,feature_076,0,15,0.0
+Mutual Information,feature_077,0,15,0.0
+Mutual Information,feature_078,0,15,0.0
+Mutual Information,feature_079,0,15,0.0
+Mutual Information,feature_080,0,15,0.0
+Mutual Information,feature_081,0,15,0.0
+Mutual Information,feature_086,0,15,0.0
+Mutual Information,feature_087,0,15,0.0
+Mutual Information,feature_089,0,15,0.0
+Mutual Information,feature_090,0,15,0.0
+Mutual Information,feature_091,0,15,0.0
+Mutual Information,feature_094,0,15,0.0
+Mutual Information,feature_096,0,15,0.0
+Mutual Information,feature_097,0,15,0.0
+Mutual Information,feature_098,0,15,0.0
+Mutual Information,feature_099,0,15,0.0
+Mutual Information,feature_100,0,15,0.0
+Mutual Information,feature_103,0,15,0.0
+Mutual Information,feature_105,0,15,0.0
+Mutual Information,feature_106,0,15,0.0
+Mutual Information,feature_107,0,15,0.0
+Mutual Information,feature_108,0,15,0.0
+Mutual Information,feature_109,0,15,0.0
+Mutual Information,feature_110,0,15,0.0
+Mutual Information,feature_113,0,15,0.0
+Mutual Information,feature_114,0,15,0.0
+Mutual Information,feature_115,0,15,0.0
+Mutual Information,feature_116,0,15,0.0
+Mutual Information,feature_117,0,15,0.0
+Mutual Information,feature_119,0,15,0.0
+Mutual Information,feature_120,0,15,0.0
+Mutual Information,feature_121,0,15,0.0
+Mutual Information,feature_122,0,15,0.0
+Mutual Information,feature_132,0,15,0.0
+Mutual Information,feature_136,0,15,0.0
+Mutual Information,feature_137,0,15,0.0
+Mutual Information,feature_138,0,15,0.0
+Mutual Information,feature_142,0,15,0.0
+Mutual Information,feature_145,0,15,0.0
+Mutual Information,feature_147,0,15,0.0
+Mutual Information,feature_149,0,15,0.0
+Mutual Information,feature_150,0,15,0.0
+Mutual Information,feature_151,0,15,0.0
+Mutual Information,feature_152,0,15,0.0
+Mutual Information,feature_153,0,15,0.0
+Mutual Information,feature_155,0,15,0.0
+Mutual Information,feature_157,0,15,0.0
+Mutual Information,feature_160,0,15,0.0
+Mutual Information,feature_163,0,15,0.0
+Mutual Information,feature_164,0,15,0.0
+Mutual Information,feature_165,0,15,0.0
+Mutual Information,feature_167,0,15,0.0
+Mutual Information,feature_168,0,15,0.0
+Mutual Information,feature_169,0,15,0.0
+Mutual Information,feature_170,0,15,0.0
+Mutual Information,feature_171,0,15,0.0
+Mutual Information,feature_177,0,15,0.0
+Mutual Information,feature_179,0,15,0.0
+Mutual Information,feature_180,0,15,0.0
+Mutual Information,feature_185,0,15,0.0
+Mutual Information,feature_186,0,15,0.0
+Mutual Information,feature_187,0,15,0.0
+Mutual Information,feature_190,0,15,0.0
+Mutual Information,feature_191,0,15,0.0
+Mutual Information,feature_192,0,15,0.0
+Mutual Information,feature_193,0,15,0.0
+Mutual Information,feature_194,0,15,0.0
+Mutual Information,feature_195,0,15,0.0
+Mutual Information,feature_197,0,15,0.0
+Mutual Information,feature_198,0,15,0.0
+Mutual Information,feature_199,0,15,0.0
+Mutual Information,feature_200,0,15,0.0
+Mutual Information,feature_202,0,15,0.0
+Mutual Information,feature_203,0,15,0.0
+Mutual Information,feature_204,0,15,0.0
+Mutual Information,feature_205,0,15,0.0
+Mutual Information,feature_207,0,15,0.0
+Mutual Information,feature_208,0,15,0.0
+Mutual Information,feature_209,0,15,0.0
+Mutual Information,feature_210,0,15,0.0
+Mutual Information,feature_211,0,15,0.0
+Mutual Information,feature_212,0,15,0.0
+Mutual Information,feature_215,0,15,0.0
+Mutual Information,feature_216,0,15,0.0
+Mutual Information,feature_217,0,15,0.0
+Mutual Information,feature_218,0,15,0.0
+Mutual Information,feature_219,0,15,0.0
+Mutual Information,feature_220,0,15,0.0
+Mutual Information,feature_221,0,15,0.0
+Mutual Information,feature_222,0,15,0.0
+Mutual Information,feature_223,0,15,0.0
+Mutual Information,feature_225,0,15,0.0
+Mutual Information,feature_227,0,15,0.0
+Mutual Information,feature_228,0,15,0.0
+Mutual Information,feature_229,0,15,0.0
+Mutual Information,feature_230,0,15,0.0
+Mutual Information,feature_231,0,15,0.0
+Mutual Information,feature_232,0,15,0.0
+Mutual Information,feature_233,0,15,0.0
+Mutual Information,feature_234,0,15,0.0
+Mutual Information,feature_235,0,15,0.0
+Mutual Information,feature_236,0,15,0.0
+Mutual Information,feature_237,0,15,0.0
+Mutual Information,feature_238,0,15,0.0
+Mutual Information,feature_239,0,15,0.0
+Mutual Information,feature_240,0,15,0.0
+Mutual Information,feature_241,0,15,0.0
+Mutual Information,feature_242,0,15,0.0
+Mutual Information,feature_243,0,15,0.0
+Mutual Information,feature_244,0,15,0.0
+Mutual Information,feature_249,0,15,0.0
+Mutual Information,feature_252,0,15,0.0
+Mutual Information,feature_253,0,15,0.0
+Mutual Information,feature_254,0,15,0.0
+Mutual Information,feature_255,0,15,0.0
+Mutual Information,feature_256,0,15,0.0
+Mutual Information,feature_257,0,15,0.0
+Mutual Information,feature_258,0,15,0.0
+Mutual Information,feature_259,0,15,0.0
+Mutual Information,feature_260,0,15,0.0
+Mutual Information,feature_261,0,15,0.0
+Mutual Information,feature_262,0,15,0.0
+Mutual Information,feature_263,0,15,0.0
+Mutual Information,feature_264,0,15,0.0
+Mutual Information,feature_265,0,15,0.0
+Mutual Information,feature_266,0,15,0.0
+Mutual Information,feature_267,0,15,0.0
+Mutual Information,feature_272,0,15,0.0
+Mutual Information,feature_273,0,15,0.0
+Mutual Information,feature_274,0,15,0.0
+Mutual Information,feature_276,0,15,0.0
+Mutual Information,feature_277,0,15,0.0
+Mutual Information,feature_280,0,15,0.0
+Mutual Information,feature_284,0,15,0.0
+Mutual Information,feature_285,0,15,0.0
+Mutual Information,feature_286,0,15,0.0
+Mutual Information,feature_287,0,15,0.0
+Mutual Information,feature_288,0,15,0.0
+Mutual Information,feature_292,0,15,0.0
+Mutual Information,feature_295,0,15,0.0
+Mutual Information,feature_297,0,15,0.0
+Mutual Information,feature_298,0,15,0.0
+Mutual Information,feature_300,0,15,0.0
+Mutual Information,feature_301,0,15,0.0
+Mutual Information,feature_302,0,15,0.0
+Mutual Information,feature_303,0,15,0.0
+Mutual Information,feature_304,0,15,0.0
+Mutual Information,feature_305,0,15,0.0
+Mutual Information,feature_314,0,15,0.0
+Mutual Information,feature_315,0,15,0.0
+Mutual Information,feature_316,0,15,0.0
+Mutual Information,feature_318,0,15,0.0
+Mutual Information,feature_319,0,15,0.0
+Mutual Information,feature_320,0,15,0.0
+Mutual Information,feature_321,0,15,0.0
+Mutual Information,feature_322,0,15,0.0
+Mutual Information,feature_323,0,15,0.0
+Mutual Information,feature_326,0,15,0.0
+Mutual Information,feature_327,0,15,0.0
+Mutual Information,feature_328,0,15,0.0
+Mutual Information,feature_329,0,15,0.0
+Mutual Information,feature_330,0,15,0.0
+Mutual Information,feature_331,0,15,0.0
+Mutual Information,feature_333,0,15,0.0
+Mutual Information,feature_336,0,15,0.0
+Mutual Information,feature_337,0,15,0.0
+Mutual Information,feature_338,0,15,0.0
+Mutual Information,feature_339,0,15,0.0
+Mutual Information,feature_341,0,15,0.0
+Mutual Information,feature_342,0,15,0.0
+Mutual Information,feature_343,0,15,0.0
+Mutual Information,feature_344,0,15,0.0
+Mutual Information,feature_346,0,15,0.0
+Mutual Information,feature_350,0,15,0.0
+Mutual Information,feature_351,0,15,0.0
+Mutual Information,feature_354,0,15,0.0
+Mutual Information,feature_355,0,15,0.0
+Mutual Information,feature_357,0,15,0.0
+Mutual Information,feature_359,0,15,0.0
+Mutual Information,feature_360,0,15,0.0
+Mutual Information,feature_361,0,15,0.0
+Mutual Information,feature_362,0,15,0.0
+Mutual Information,feature_363,0,15,0.0
+Mutual Information,feature_365,0,15,0.0
+Mutual Information,feature_366,0,15,0.0
+Mutual Information,feature_367,0,15,0.0
+Mutual Information,feature_369,0,15,0.0
+Mutual Information,feature_370,0,15,0.0
+Mutual Information,feature_371,0,15,0.0
+Mutual Information,feature_372,0,15,0.0
+Mutual Information,feature_373,0,15,0.0
+Mutual Information,feature_374,0,15,0.0
+Mutual Information,feature_375,0,15,0.0
+Mutual Information,feature_376,0,15,0.0
+Mutual Information,feature_377,0,15,0.0
+Mutual Information,feature_379,0,15,0.0
+Mutual Information,feature_380,0,15,0.0
+Mutual Information,feature_381,0,15,0.0
+Mutual Information,feature_382,0,15,0.0
+Mutual Information,feature_384,0,15,0.0
+Mutual Information,feature_389,0,15,0.0
+Mutual Information,feature_390,0,15,0.0
+Mutual Information,feature_391,0,15,0.0
+Mutual Information,feature_392,0,15,0.0
+Mutual Information,feature_393,0,15,0.0
+Mutual Information,feature_394,0,15,0.0
+Mutual Information,feature_395,0,15,0.0
+Mutual Information,feature_396,0,15,0.0
+Mutual Information,feature_397,0,15,0.0
+Mutual Information,feature_398,0,15,0.0
+Mutual Information,feature_399,0,15,0.0
+Mutual Information,feature_400,0,15,0.0
+Mutual Information,feature_401,0,15,0.0
+Mutual Information,feature_402,0,15,0.0
+Mutual Information,feature_403,0,15,0.0
+Mutual Information,feature_404,0,15,0.0
+Mutual Information,feature_405,0,15,0.0
+Mutual Information,feature_409,0,15,0.0
+Mutual Information,feature_410,0,15,0.0
+Mutual Information,feature_411,0,15,0.0
+Mutual Information,feature_415,0,15,0.0
+Mutual Information,feature_419,0,15,0.0
+Mutual Information,feature_420,0,15,0.0
+Mutual Information,feature_422,0,15,0.0
+Mutual Information,feature_423,0,15,0.0
+Mutual Information,feature_424,0,15,0.0
+Mutual Information,feature_425,0,15,0.0
+Mutual Information,feature_428,0,15,0.0
+Mutual Information,feature_430,0,15,0.0
+Mutual Information,feature_431,0,15,0.0
+Mutual Information,feature_432,0,15,0.0
+Mutual Information,feature_433,0,15,0.0
+Mutual Information,feature_434,0,15,0.0
+Mutual Information,feature_435,0,15,0.0
+Mutual Information,feature_436,0,15,0.0
+Mutual Information,feature_437,0,15,0.0
+Mutual Information,feature_439,0,15,0.0
+Mutual Information,feature_440,0,15,0.0
+Mutual Information,feature_442,0,15,0.0
+Mutual Information,feature_443,0,15,0.0
+Mutual Information,feature_447,0,15,0.0
+Mutual Information,feature_450,0,15,0.0
+Mutual Information,feature_451,0,15,0.0
+Mutual Information,feature_452,0,15,0.0
+Mutual Information,feature_455,0,15,0.0
+Mutual Information,feature_456,0,15,0.0
+Mutual Information,feature_457,0,15,0.0
+Mutual Information,feature_458,0,15,0.0
+Mutual Information,feature_459,0,15,0.0
+Mutual Information,feature_460,0,15,0.0
+Mutual Information,feature_461,0,15,0.0
+Mutual Information,feature_462,0,15,0.0
+Mutual Information,feature_463,0,15,0.0
+Mutual Information,feature_464,0,15,0.0
+Mutual Information,feature_465,0,15,0.0
+Mutual Information,feature_466,0,15,0.0
+Mutual Information,feature_467,0,15,0.0
+Mutual Information,feature_469,0,15,0.0
+Mutual Information,feature_470,0,15,0.0
+Mutual Information,feature_472,0,15,0.0
+Mutual Information,feature_473,0,15,0.0
+Mutual Information,feature_474,0,15,0.0
+Mutual Information,feature_475,0,15,0.0
+Mutual Information,feature_476,0,15,0.0
+Mutual Information,feature_477,0,15,0.0
+Mutual Information,feature_480,0,15,0.0
+Mutual Information,feature_481,0,15,0.0
+Mutual Information,feature_482,0,15,0.0
+Mutual Information,feature_483,0,15,0.0
+Mutual Information,feature_484,0,15,0.0
+Mutual Information,feature_486,0,15,0.0
+Mutual Information,feature_487,0,15,0.0
+Mutual Information,feature_488,0,15,0.0
+Mutual Information,feature_493,0,15,0.0
+Mutual Information,feature_494,0,15,0.0
+Mutual Information,feature_495,0,15,0.0
+Mutual Information,feature_497,0,15,0.0
+Mutual Information,feature_499,0,15,0.0
+Mutual Information,feature_502,0,15,0.0
+Mutual Information,feature_503,0,15,0.0
+Mutual Information,feature_504,0,15,0.0
+Mutual Information,feature_505,0,15,0.0
+Mutual Information,feature_506,0,15,0.0
+Mutual Information,feature_507,0,15,0.0
+Mutual Information,feature_508,0,15,0.0
+Mutual Information,feature_509,0,15,0.0
+Mutual Information,feature_510,0,15,0.0
+Mutual Information,feature_513,0,15,0.0
+Mutual Information,feature_514,0,15,0.0
+Mutual Information,feature_515,0,15,0.0
+Mutual Information,feature_516,0,15,0.0
+Mutual Information,feature_521,0,15,0.0
+Mutual Information,feature_524,0,15,0.0
+Mutual Information,feature_525,0,15,0.0
+Mutual Information,feature_527,0,15,0.0
+Mutual Information,feature_528,0,15,0.0
+Mutual Information,feature_529,0,15,0.0
+Mutual Information,feature_530,0,15,0.0
+Mutual Information,feature_531,0,15,0.0
+Mutual Information,feature_532,0,15,0.0
+Mutual Information,feature_533,0,15,0.0
+Mutual Information,feature_534,0,15,0.0
+Mutual Information,feature_535,0,15,0.0
+Mutual Information,feature_536,0,15,0.0
+Mutual Information,feature_537,0,15,0.0
+Mutual Information,feature_538,0,15,0.0
+Mutual Information,feature_539,0,15,0.0
+Mutual Information,feature_545,0,15,0.0
+Mutual Information,feature_547,0,15,0.0
+Mutual Information,feature_549,0,15,0.0
+Mutual Information,feature_550,0,15,0.0
+Mutual Information,feature_551,0,15,0.0
+Mutual Information,feature_553,0,15,0.0
+Mutual Information,feature_554,0,15,0.0
+Mutual Information,feature_555,0,15,0.0
+Mutual Information,feature_557,0,15,0.0
+Mutual Information,feature_558,0,15,0.0
+Mutual Information,feature_560,0,15,0.0
+Mutual Information,feature_565,0,15,0.0
+Mutual Information,feature_566,0,15,0.0
+Mutual Information,feature_567,0,15,0.0
+Mutual Information,feature_568,0,15,0.0
+Mutual Information,feature_570,0,15,0.0
+Mutual Information,feature_581,0,15,0.0
+Mutual Information,feature_582,0,15,0.0
+Mutual Information,feature_585,0,15,0.0
+Mutual Information,feature_586,0,15,0.0
+Mutual Information,feature_588,0,15,0.0
+Mutual Information,feature_590,0,15,0.0
+L1 Logistic Regression,feature_060,15,15,1.0
+L1 Logistic Regression,feature_065,15,15,1.0
+L1 Logistic Regression,feature_076,15,15,1.0
+L1 Logistic Regression,feature_122,15,15,1.0
+L1 Logistic Regression,feature_130,15,15,1.0
+L1 Logistic Regression,feature_500,15,15,1.0
+L1 Logistic Regression,feature_501,15,15,1.0
+L1 Logistic Regression,feature_512,15,15,1.0
+L1 Logistic Regression,feature_022,14,15,0.9333
+L1 Logistic Regression,feature_139,14,15,0.9333
+L1 Logistic Regression,feature_424,14,15,0.9333
+L1 Logistic Regression,feature_444,14,15,0.9333
+L1 Logistic Regression,feature_481,14,15,0.9333
+L1 Logistic Regression,feature_015,13,15,0.8667
+L1 Logistic Regression,feature_057,13,15,0.8667
+L1 Logistic Regression,feature_104,13,15,0.8667
+L1 Logistic Regression,feature_105,13,15,0.8667
+L1 Logistic Regression,feature_114,13,15,0.8667
+L1 Logistic Regression,feature_133,13,15,0.8667
+L1 Logistic Regression,feature_144,13,15,0.8667
+L1 Logistic Regression,feature_217,13,15,0.8667
+L1 Logistic Regression,feature_282,13,15,0.8667
+L1 Logistic Regression,feature_434,13,15,0.8667
+L1 Logistic Regression,feature_461,13,15,0.8667
+L1 Logistic Regression,feature_574,13,15,0.8667
+L1 Logistic Regression,feature_311,12,15,0.8
+L1 Logistic Regression,feature_349,12,15,0.8
+L1 Logistic Regression,feature_350,12,15,0.8
+L1 Logistic Regression,feature_438,12,15,0.8
+L1 Logistic Regression,feature_485,12,15,0.8
+L1 Logistic Regression,feature_489,12,15,0.8
+L1 Logistic Regression,feature_032,11,15,0.7333
+L1 Logistic Regression,feature_082,11,15,0.7333
+L1 Logistic Regression,feature_101,11,15,0.7333
+L1 Logistic Regression,feature_143,11,15,0.7333
+L1 Logistic Regression,feature_215,11,15,0.7333
+L1 Logistic Regression,feature_250,11,15,0.7333
+L1 Logistic Regression,feature_366,11,15,0.7333
+L1 Logistic Regression,feature_487,11,15,0.7333
+L1 Logistic Regression,feature_511,11,15,0.7333
+L1 Logistic Regression,feature_564,11,15,0.7333
+L1 Logistic Regression,feature_087,10,15,0.6667
+L1 Logistic Regression,feature_494,10,15,0.6667
+L1 Logistic Regression,feature_020,9,15,0.6
+L1 Logistic Regression,feature_103,9,15,0.6
+L1 Logistic Regression,feature_146,9,15,0.6
+L1 Logistic Regression,feature_317,9,15,0.6
+L1 Logistic Regression,feature_352,9,15,0.6
+L1 Logistic Regression,feature_542,9,15,0.6
+L1 Logistic Regression,feature_563,9,15,0.6
+L1 Logistic Regression,feature_029,8,15,0.5333
+L1 Logistic Regression,feature_091,8,15,0.5333
+L1 Logistic Regression,feature_184,8,15,0.5333
+L1 Logistic Regression,feature_196,8,15,0.5333
+L1 Logistic Regression,feature_345,8,15,0.5333
+L1 Logistic Regression,feature_456,8,15,0.5333
+L1 Logistic Regression,feature_469,8,15,0.5333
+L1 Logistic Regression,feature_570,8,15,0.5333
+L1 Logistic Regression,feature_588,8,15,0.5333
+L1 Logistic Regression,feature_021,7,15,0.4667
+L1 Logistic Regression,feature_041,7,15,0.4667
+L1 Logistic Regression,feature_086,7,15,0.4667
+L1 Logistic Regression,feature_096,7,15,0.4667
+L1 Logistic Regression,feature_112,7,15,0.4667
+L1 Logistic Regression,feature_281,7,15,0.4667
+L1 Logistic Regression,feature_036,6,15,0.4
+L1 Logistic Regression,feature_115,6,15,0.4
+L1 Logistic Regression,feature_123,6,15,0.4
+L1 Logistic Regression,feature_128,6,15,0.4
+L1 Logistic Regression,feature_147,6,15,0.4
+L1 Logistic Regression,feature_318,6,15,0.4
+L1 Logistic Regression,feature_549,6,15,0.4
+L1 Logistic Regression,feature_568,6,15,0.4
+L1 Logistic Regression,feature_028,5,15,0.3333
+L1 Logistic Regression,feature_035,5,15,0.3333
+L1 Logistic Regression,feature_037,5,15,0.3333
+L1 Logistic Regression,feature_059,5,15,0.3333
+L1 Logistic Regression,feature_072,5,15,0.3333
+L1 Logistic Regression,feature_090,5,15,0.3333
+L1 Logistic Regression,feature_109,5,15,0.3333
+L1 Logistic Regression,feature_127,5,15,0.3333
+L1 Logistic Regression,feature_131,5,15,0.3333
+L1 Logistic Regression,feature_159,5,15,0.3333
+L1 Logistic Regression,feature_216,5,15,0.3333
+L1 Logistic Regression,feature_392,5,15,0.3333
+L1 Logistic Regression,feature_548,5,15,0.3333
+L1 Logistic Regression,feature_562,5,15,0.3333
+L1 Logistic Regression,feature_010,4,15,0.2667
+L1 Logistic Regression,feature_025,4,15,0.2667
+L1 Logistic Regression,feature_069,4,15,0.2667
+L1 Logistic Regression,feature_071,4,15,0.2667
+L1 Logistic Regression,feature_079,4,15,0.2667
+L1 Logistic Regression,feature_108,4,15,0.2667
+L1 Logistic Regression,feature_169,4,15,0.2667
+L1 Logistic Regression,feature_248,4,15,0.2667
+L1 Logistic Regression,feature_271,4,15,0.2667
+L1 Logistic Regression,feature_313,4,15,0.2667
+L1 Logistic Regression,feature_361,4,15,0.2667
+L1 Logistic Regression,feature_454,4,15,0.2667
+L1 Logistic Regression,feature_472,4,15,0.2667
+L1 Logistic Regression,feature_488,4,15,0.2667
+L1 Logistic Regression,feature_492,4,15,0.2667
+L1 Logistic Regression,feature_558,4,15,0.2667
+L1 Logistic Regression,feature_589,4,15,0.2667
+L1 Logistic Regression,feature_001,3,15,0.2
+L1 Logistic Regression,feature_011,3,15,0.2
+L1 Logistic Regression,feature_026,3,15,0.2
+L1 Logistic Regression,feature_040,3,15,0.2
+L1 Logistic Regression,feature_046,3,15,0.2
+L1 Logistic Regression,feature_118,3,15,0.2
+L1 Logistic Regression,feature_135,3,15,0.2
+L1 Logistic Regression,feature_189,3,15,0.2
+L1 Logistic Regression,feature_202,3,15,0.2
+L1 Logistic Regression,feature_214,3,15,0.2
+L1 Logistic Regression,feature_293,3,15,0.2
+L1 Logistic Regression,feature_302,3,15,0.2
+L1 Logistic Regression,feature_303,3,15,0.2
+L1 Logistic Regression,feature_356,3,15,0.2
+L1 Logistic Regression,feature_357,3,15,0.2
+L1 Logistic Regression,feature_416,3,15,0.2
+L1 Logistic Regression,feature_490,3,15,0.2
+L1 Logistic Regression,feature_578,3,15,0.2
+L1 Logistic Regression,feature_582,3,15,0.2
+L1 Logistic Regression,feature_004,2,15,0.1333
+L1 Logistic Regression,feature_009,2,15,0.1333
+L1 Logistic Regression,feature_017,2,15,0.1333
+L1 Logistic Regression,feature_024,2,15,0.1333
+L1 Logistic Regression,feature_039,2,15,0.1333
+L1 Logistic Regression,feature_044,2,15,0.1333
+L1 Logistic Regression,feature_063,2,15,0.1333
+L1 Logistic Regression,feature_084,2,15,0.1333
+L1 Logistic Regression,feature_088,2,15,0.1333
+L1 Logistic Regression,feature_100,2,15,0.1333
+L1 Logistic Regression,feature_110,2,15,0.1333
+L1 Logistic Regression,feature_116,2,15,0.1333
+L1 Logistic Regression,feature_124,2,15,0.1333
+L1 Logistic Regression,feature_126,2,15,0.1333
+L1 Logistic Regression,feature_132,2,15,0.1333
+L1 Logistic Regression,feature_138,2,15,0.1333
+L1 Logistic Regression,feature_153,2,15,0.1333
+L1 Logistic Regression,feature_161,2,15,0.1333
+L1 Logistic Regression,feature_198,2,15,0.1333
+L1 Logistic Regression,feature_206,2,15,0.1333
+L1 Logistic Regression,feature_209,2,15,0.1333
+L1 Logistic Regression,feature_219,2,15,0.1333
+L1 Logistic Regression,feature_287,2,15,0.1333
+L1 Logistic Regression,feature_294,2,15,0.1333
+L1 Logistic Regression,feature_320,2,15,0.1333
+L1 Logistic Regression,feature_347,2,15,0.1333
+L1 Logistic Regression,feature_354,2,15,0.1333
+L1 Logistic Regression,feature_410,2,15,0.1333
+L1 Logistic Regression,feature_418,2,15,0.1333
+L1 Logistic Regression,feature_419,2,15,0.1333
+L1 Logistic Regression,feature_445,2,15,0.1333
+L1 Logistic Regression,feature_449,2,15,0.1333
+L1 Logistic Regression,feature_474,2,15,0.1333
+L1 Logistic Regression,feature_486,2,15,0.1333
+L1 Logistic Regression,feature_519,2,15,0.1333
+L1 Logistic Regression,feature_550,2,15,0.1333
+L1 Logistic Regression,feature_567,2,15,0.1333
+L1 Logistic Regression,feature_571,2,15,0.1333
+L1 Logistic Regression,feature_572,2,15,0.1333
+L1 Logistic Regression,feature_579,2,15,0.1333
+L1 Logistic Regression,feature_005,1,15,0.0667
+L1 Logistic Regression,feature_007,1,15,0.0667
+L1 Logistic Regression,feature_013,1,15,0.0667
+L1 Logistic Regression,feature_023,1,15,0.0667
+L1 Logistic Regression,feature_030,1,15,0.0667
+L1 Logistic Regression,feature_031,1,15,0.0667
+L1 Logistic Regression,feature_038,1,15,0.0667
+L1 Logistic Regression,feature_045,1,15,0.0667
+L1 Logistic Regression,feature_068,1,15,0.0667
+L1 Logistic Regression,feature_073,1,15,0.0667
+L1 Logistic Regression,feature_078,1,15,0.0667
+L1 Logistic Regression,feature_083,1,15,0.0667
+L1 Logistic Regression,feature_085,1,15,0.0667
+L1 Logistic Regression,feature_089,1,15,0.0667
+L1 Logistic Regression,feature_092,1,15,0.0667
+L1 Logistic Regression,feature_107,1,15,0.0667
+L1 Logistic Regression,feature_117,1,15,0.0667
+L1 Logistic Regression,feature_121,1,15,0.0667
+L1 Logistic Regression,feature_152,1,15,0.0667
+L1 Logistic Regression,feature_156,1,15,0.0667
+L1 Logistic Regression,feature_201,1,15,0.0667
+L1 Logistic Regression,feature_240,1,15,0.0667
+L1 Logistic Regression,feature_254,1,15,0.0667
+L1 Logistic Regression,feature_255,1,15,0.0667
+L1 Logistic Regression,feature_273,1,15,0.0667
+L1 Logistic Regression,feature_275,1,15,0.0667
+L1 Logistic Regression,feature_284,1,15,0.0667
+L1 Logistic Regression,feature_296,1,15,0.0667
+L1 Logistic Regression,feature_307,1,15,0.0667
+L1 Logistic Regression,feature_309,1,15,0.0667
+L1 Logistic Regression,feature_325,1,15,0.0667
+L1 Logistic Regression,feature_332,1,15,0.0667
+L1 Logistic Regression,feature_334,1,15,0.0667
+L1 Logistic Regression,feature_338,1,15,0.0667
+L1 Logistic Regression,feature_341,1,15,0.0667
+L1 Logistic Regression,feature_351,1,15,0.0667
+L1 Logistic Regression,feature_364,1,15,0.0667
+L1 Logistic Regression,feature_378,1,15,0.0667
+L1 Logistic Regression,feature_383,1,15,0.0667
+L1 Logistic Regression,feature_411,1,15,0.0667
+L1 Logistic Regression,feature_412,1,15,0.0667
+L1 Logistic Regression,feature_414,1,15,0.0667
+L1 Logistic Regression,feature_420,1,15,0.0667
+L1 Logistic Regression,feature_432,1,15,0.0667
+L1 Logistic Regression,feature_447,1,15,0.0667
+L1 Logistic Regression,feature_468,1,15,0.0667
+L1 Logistic Regression,feature_473,1,15,0.0667
+L1 Logistic Regression,feature_477,1,15,0.0667
+L1 Logistic Regression,feature_483,1,15,0.0667
+L1 Logistic Regression,feature_484,1,15,0.0667
+L1 Logistic Regression,feature_491,1,15,0.0667
+L1 Logistic Regression,feature_497,1,15,0.0667
+L1 Logistic Regression,feature_526,1,15,0.0667
+L1 Logistic Regression,feature_543,1,15,0.0667
+L1 Logistic Regression,feature_545,1,15,0.0667
+L1 Logistic Regression,feature_561,1,15,0.0667
+L1 Logistic Regression,feature_569,1,15,0.0667
+L1 Logistic Regression,feature_585,1,15,0.0667
+L1 Logistic Regression,feature_002,0,15,0.0
+L1 Logistic Regression,feature_003,0,15,0.0
+L1 Logistic Regression,feature_006,0,15,0.0
+L1 Logistic Regression,feature_008,0,15,0.0
+L1 Logistic Regression,feature_012,0,15,0.0
+L1 Logistic Regression,feature_014,0,15,0.0
+L1 Logistic Regression,feature_016,0,15,0.0
+L1 Logistic Regression,feature_018,0,15,0.0
+L1 Logistic Regression,feature_019,0,15,0.0
+L1 Logistic Regression,feature_027,0,15,0.0
+L1 Logistic Regression,feature_033,0,15,0.0
+L1 Logistic Regression,feature_034,0,15,0.0
+L1 Logistic Regression,feature_042,0,15,0.0
+L1 Logistic Regression,feature_043,0,15,0.0
+L1 Logistic Regression,feature_047,0,15,0.0
+L1 Logistic Regression,feature_048,0,15,0.0
+L1 Logistic Regression,feature_049,0,15,0.0
+L1 Logistic Regression,feature_050,0,15,0.0
+L1 Logistic Regression,feature_051,0,15,0.0
+L1 Logistic Regression,feature_052,0,15,0.0
+L1 Logistic Regression,feature_053,0,15,0.0
+L1 Logistic Regression,feature_054,0,15,0.0
+L1 Logistic Regression,feature_055,0,15,0.0
+L1 Logistic Regression,feature_056,0,15,0.0
+L1 Logistic Regression,feature_058,0,15,0.0
+L1 Logistic Regression,feature_061,0,15,0.0
+L1 Logistic Regression,feature_062,0,15,0.0
+L1 Logistic Regression,feature_064,0,15,0.0
+L1 Logistic Regression,feature_066,0,15,0.0
+L1 Logistic Regression,feature_067,0,15,0.0
+L1 Logistic Regression,feature_070,0,15,0.0
+L1 Logistic Regression,feature_074,0,15,0.0
+L1 Logistic Regression,feature_075,0,15,0.0
+L1 Logistic Regression,feature_077,0,15,0.0
+L1 Logistic Regression,feature_080,0,15,0.0
+L1 Logistic Regression,feature_081,0,15,0.0
+L1 Logistic Regression,feature_093,0,15,0.0
+L1 Logistic Regression,feature_094,0,15,0.0
+L1 Logistic Regression,feature_095,0,15,0.0
+L1 Logistic Regression,feature_097,0,15,0.0
+L1 Logistic Regression,feature_098,0,15,0.0
+L1 Logistic Regression,feature_099,0,15,0.0
+L1 Logistic Regression,feature_102,0,15,0.0
+L1 Logistic Regression,feature_106,0,15,0.0
+L1 Logistic Regression,feature_111,0,15,0.0
+L1 Logistic Regression,feature_113,0,15,0.0
+L1 Logistic Regression,feature_119,0,15,0.0
+L1 Logistic Regression,feature_120,0,15,0.0
+L1 Logistic Regression,feature_125,0,15,0.0
+L1 Logistic Regression,feature_129,0,15,0.0
+L1 Logistic Regression,feature_134,0,15,0.0
+L1 Logistic Regression,feature_136,0,15,0.0
+L1 Logistic Regression,feature_137,0,15,0.0
+L1 Logistic Regression,feature_140,0,15,0.0
+L1 Logistic Regression,feature_141,0,15,0.0
+L1 Logistic Regression,feature_142,0,15,0.0
+L1 Logistic Regression,feature_145,0,15,0.0
+L1 Logistic Regression,feature_148,0,15,0.0
+L1 Logistic Regression,feature_149,0,15,0.0
+L1 Logistic Regression,feature_150,0,15,0.0
+L1 Logistic Regression,feature_151,0,15,0.0
+L1 Logistic Regression,feature_154,0,15,0.0
+L1 Logistic Regression,feature_155,0,15,0.0
+L1 Logistic Regression,feature_157,0,15,0.0
+L1 Logistic Regression,feature_158,0,15,0.0
+L1 Logistic Regression,feature_160,0,15,0.0
+L1 Logistic Regression,feature_162,0,15,0.0
+L1 Logistic Regression,feature_163,0,15,0.0
+L1 Logistic Regression,feature_164,0,15,0.0
+L1 Logistic Regression,feature_165,0,15,0.0
+L1 Logistic Regression,feature_166,0,15,0.0
+L1 Logistic Regression,feature_167,0,15,0.0
+L1 Logistic Regression,feature_168,0,15,0.0
+L1 Logistic Regression,feature_170,0,15,0.0
+L1 Logistic Regression,feature_171,0,15,0.0
+L1 Logistic Regression,feature_172,0,15,0.0
+L1 Logistic Regression,feature_173,0,15,0.0
+L1 Logistic Regression,feature_174,0,15,0.0
+L1 Logistic Regression,feature_175,0,15,0.0
+L1 Logistic Regression,feature_176,0,15,0.0
+L1 Logistic Regression,feature_177,0,15,0.0
+L1 Logistic Regression,feature_178,0,15,0.0
+L1 Logistic Regression,feature_179,0,15,0.0
+L1 Logistic Regression,feature_180,0,15,0.0
+L1 Logistic Regression,feature_181,0,15,0.0
+L1 Logistic Regression,feature_182,0,15,0.0
+L1 Logistic Regression,feature_183,0,15,0.0
+L1 Logistic Regression,feature_185,0,15,0.0
+L1 Logistic Regression,feature_186,0,15,0.0
+L1 Logistic Regression,feature_187,0,15,0.0
+L1 Logistic Regression,feature_188,0,15,0.0
+L1 Logistic Regression,feature_190,0,15,0.0
+L1 Logistic Regression,feature_191,0,15,0.0
+L1 Logistic Regression,feature_192,0,15,0.0
+L1 Logistic Regression,feature_193,0,15,0.0
+L1 Logistic Regression,feature_194,0,15,0.0
+L1 Logistic Regression,feature_195,0,15,0.0
+L1 Logistic Regression,feature_197,0,15,0.0
+L1 Logistic Regression,feature_199,0,15,0.0
+L1 Logistic Regression,feature_200,0,15,0.0
+L1 Logistic Regression,feature_203,0,15,0.0
+L1 Logistic Regression,feature_204,0,15,0.0
+L1 Logistic Regression,feature_205,0,15,0.0
+L1 Logistic Regression,feature_207,0,15,0.0
+L1 Logistic Regression,feature_208,0,15,0.0
+L1 Logistic Regression,feature_210,0,15,0.0
+L1 Logistic Regression,feature_211,0,15,0.0
+L1 Logistic Regression,feature_212,0,15,0.0
+L1 Logistic Regression,feature_213,0,15,0.0
+L1 Logistic Regression,feature_218,0,15,0.0
+L1 Logistic Regression,feature_220,0,15,0.0
+L1 Logistic Regression,feature_221,0,15,0.0
+L1 Logistic Regression,feature_222,0,15,0.0
+L1 Logistic Regression,feature_223,0,15,0.0
+L1 Logistic Regression,feature_224,0,15,0.0
+L1 Logistic Regression,feature_225,0,15,0.0
+L1 Logistic Regression,feature_226,0,15,0.0
+L1 Logistic Regression,feature_227,0,15,0.0
+L1 Logistic Regression,feature_228,0,15,0.0
+L1 Logistic Regression,feature_229,0,15,0.0
+L1 Logistic Regression,feature_230,0,15,0.0
+L1 Logistic Regression,feature_231,0,15,0.0
+L1 Logistic Regression,feature_232,0,15,0.0
+L1 Logistic Regression,feature_233,0,15,0.0
+L1 Logistic Regression,feature_234,0,15,0.0
+L1 Logistic Regression,feature_235,0,15,0.0
+L1 Logistic Regression,feature_236,0,15,0.0
+L1 Logistic Regression,feature_237,0,15,0.0
+L1 Logistic Regression,feature_238,0,15,0.0
+L1 Logistic Regression,feature_239,0,15,0.0
+L1 Logistic Regression,feature_241,0,15,0.0
+L1 Logistic Regression,feature_242,0,15,0.0
+L1 Logistic Regression,feature_243,0,15,0.0
+L1 Logistic Regression,feature_244,0,15,0.0
+L1 Logistic Regression,feature_245,0,15,0.0
+L1 Logistic Regression,feature_246,0,15,0.0
+L1 Logistic Regression,feature_247,0,15,0.0
+L1 Logistic Regression,feature_249,0,15,0.0
+L1 Logistic Regression,feature_251,0,15,0.0
+L1 Logistic Regression,feature_252,0,15,0.0
+L1 Logistic Regression,feature_253,0,15,0.0
+L1 Logistic Regression,feature_256,0,15,0.0
+L1 Logistic Regression,feature_257,0,15,0.0
+L1 Logistic Regression,feature_258,0,15,0.0
+L1 Logistic Regression,feature_259,0,15,0.0
+L1 Logistic Regression,feature_260,0,15,0.0
+L1 Logistic Regression,feature_261,0,15,0.0
+L1 Logistic Regression,feature_262,0,15,0.0
+L1 Logistic Regression,feature_263,0,15,0.0
+L1 Logistic Regression,feature_264,0,15,0.0
+L1 Logistic Regression,feature_265,0,15,0.0
+L1 Logistic Regression,feature_266,0,15,0.0
+L1 Logistic Regression,feature_267,0,15,0.0
+L1 Logistic Regression,feature_268,0,15,0.0
+L1 Logistic Regression,feature_269,0,15,0.0
+L1 Logistic Regression,feature_270,0,15,0.0
+L1 Logistic Regression,feature_272,0,15,0.0
+L1 Logistic Regression,feature_274,0,15,0.0
+L1 Logistic Regression,feature_276,0,15,0.0
+L1 Logistic Regression,feature_277,0,15,0.0
+L1 Logistic Regression,feature_278,0,15,0.0
+L1 Logistic Regression,feature_279,0,15,0.0
+L1 Logistic Regression,feature_280,0,15,0.0
+L1 Logistic Regression,feature_283,0,15,0.0
+L1 Logistic Regression,feature_285,0,15,0.0
+L1 Logistic Regression,feature_286,0,15,0.0
+L1 Logistic Regression,feature_288,0,15,0.0
+L1 Logistic Regression,feature_289,0,15,0.0
+L1 Logistic Regression,feature_290,0,15,0.0
+L1 Logistic Regression,feature_291,0,15,0.0
+L1 Logistic Regression,feature_292,0,15,0.0
+L1 Logistic Regression,feature_295,0,15,0.0
+L1 Logistic Regression,feature_297,0,15,0.0
+L1 Logistic Regression,feature_298,0,15,0.0
+L1 Logistic Regression,feature_299,0,15,0.0
+L1 Logistic Regression,feature_300,0,15,0.0
+L1 Logistic Regression,feature_301,0,15,0.0
+L1 Logistic Regression,feature_304,0,15,0.0
+L1 Logistic Regression,feature_305,0,15,0.0
+L1 Logistic Regression,feature_306,0,15,0.0
+L1 Logistic Regression,feature_308,0,15,0.0
+L1 Logistic Regression,feature_310,0,15,0.0
+L1 Logistic Regression,feature_312,0,15,0.0
+L1 Logistic Regression,feature_314,0,15,0.0
+L1 Logistic Regression,feature_315,0,15,0.0
+L1 Logistic Regression,feature_316,0,15,0.0
+L1 Logistic Regression,feature_319,0,15,0.0
+L1 Logistic Regression,feature_321,0,15,0.0
+L1 Logistic Regression,feature_322,0,15,0.0
+L1 Logistic Regression,feature_323,0,15,0.0
+L1 Logistic Regression,feature_324,0,15,0.0
+L1 Logistic Regression,feature_326,0,15,0.0
+L1 Logistic Regression,feature_327,0,15,0.0
+L1 Logistic Regression,feature_328,0,15,0.0
+L1 Logistic Regression,feature_329,0,15,0.0
+L1 Logistic Regression,feature_330,0,15,0.0
+L1 Logistic Regression,feature_331,0,15,0.0
+L1 Logistic Regression,feature_333,0,15,0.0
+L1 Logistic Regression,feature_335,0,15,0.0
+L1 Logistic Regression,feature_336,0,15,0.0
+L1 Logistic Regression,feature_337,0,15,0.0
+L1 Logistic Regression,feature_339,0,15,0.0
+L1 Logistic Regression,feature_340,0,15,0.0
+L1 Logistic Regression,feature_342,0,15,0.0
+L1 Logistic Regression,feature_343,0,15,0.0
+L1 Logistic Regression,feature_344,0,15,0.0
+L1 Logistic Regression,feature_346,0,15,0.0
+L1 Logistic Regression,feature_348,0,15,0.0
+L1 Logistic Regression,feature_353,0,15,0.0
+L1 Logistic Regression,feature_355,0,15,0.0
+L1 Logistic Regression,feature_358,0,15,0.0
+L1 Logistic Regression,feature_359,0,15,0.0
+L1 Logistic Regression,feature_360,0,15,0.0
+L1 Logistic Regression,feature_362,0,15,0.0
+L1 Logistic Regression,feature_363,0,15,0.0
+L1 Logistic Regression,feature_365,0,15,0.0
+L1 Logistic Regression,feature_367,0,15,0.0
+L1 Logistic Regression,feature_368,0,15,0.0
+L1 Logistic Regression,feature_369,0,15,0.0
+L1 Logistic Regression,feature_370,0,15,0.0
+L1 Logistic Regression,feature_371,0,15,0.0
+L1 Logistic Regression,feature_372,0,15,0.0
+L1 Logistic Regression,feature_373,0,15,0.0
+L1 Logistic Regression,feature_374,0,15,0.0
+L1 Logistic Regression,feature_375,0,15,0.0
+L1 Logistic Regression,feature_376,0,15,0.0
+L1 Logistic Regression,feature_377,0,15,0.0
+L1 Logistic Regression,feature_379,0,15,0.0
+L1 Logistic Regression,feature_380,0,15,0.0
+L1 Logistic Regression,feature_381,0,15,0.0
+L1 Logistic Regression,feature_382,0,15,0.0
+L1 Logistic Regression,feature_384,0,15,0.0
+L1 Logistic Regression,feature_385,0,15,0.0
+L1 Logistic Regression,feature_386,0,15,0.0
+L1 Logistic Regression,feature_387,0,15,0.0
+L1 Logistic Regression,feature_388,0,15,0.0
+L1 Logistic Regression,feature_389,0,15,0.0
+L1 Logistic Regression,feature_390,0,15,0.0
+L1 Logistic Regression,feature_391,0,15,0.0
+L1 Logistic Regression,feature_393,0,15,0.0
+L1 Logistic Regression,feature_394,0,15,0.0
+L1 Logistic Regression,feature_395,0,15,0.0
+L1 Logistic Regression,feature_396,0,15,0.0
+L1 Logistic Regression,feature_397,0,15,0.0
+L1 Logistic Regression,feature_398,0,15,0.0
+L1 Logistic Regression,feature_399,0,15,0.0
+L1 Logistic Regression,feature_400,0,15,0.0
+L1 Logistic Regression,feature_401,0,15,0.0
+L1 Logistic Regression,feature_402,0,15,0.0
+L1 Logistic Regression,feature_403,0,15,0.0
+L1 Logistic Regression,feature_404,0,15,0.0
+L1 Logistic Regression,feature_405,0,15,0.0
+L1 Logistic Regression,feature_406,0,15,0.0
+L1 Logistic Regression,feature_407,0,15,0.0
+L1 Logistic Regression,feature_408,0,15,0.0
+L1 Logistic Regression,feature_409,0,15,0.0
+L1 Logistic Regression,feature_413,0,15,0.0
+L1 Logistic Regression,feature_415,0,15,0.0
+L1 Logistic Regression,feature_417,0,15,0.0
+L1 Logistic Regression,feature_421,0,15,0.0
+L1 Logistic Regression,feature_422,0,15,0.0
+L1 Logistic Regression,feature_423,0,15,0.0
+L1 Logistic Regression,feature_425,0,15,0.0
+L1 Logistic Regression,feature_426,0,15,0.0
+L1 Logistic Regression,feature_427,0,15,0.0
+L1 Logistic Regression,feature_428,0,15,0.0
+L1 Logistic Regression,feature_429,0,15,0.0
+L1 Logistic Regression,feature_430,0,15,0.0
+L1 Logistic Regression,feature_431,0,15,0.0
+L1 Logistic Regression,feature_433,0,15,0.0
+L1 Logistic Regression,feature_435,0,15,0.0
+L1 Logistic Regression,feature_436,0,15,0.0
+L1 Logistic Regression,feature_437,0,15,0.0
+L1 Logistic Regression,feature_439,0,15,0.0
+L1 Logistic Regression,feature_440,0,15,0.0
+L1 Logistic Regression,feature_441,0,15,0.0
+L1 Logistic Regression,feature_442,0,15,0.0
+L1 Logistic Regression,feature_443,0,15,0.0
+L1 Logistic Regression,feature_446,0,15,0.0
+L1 Logistic Regression,feature_448,0,15,0.0
+L1 Logistic Regression,feature_450,0,15,0.0
+L1 Logistic Regression,feature_451,0,15,0.0
+L1 Logistic Regression,feature_452,0,15,0.0
+L1 Logistic Regression,feature_453,0,15,0.0
+L1 Logistic Regression,feature_455,0,15,0.0
+L1 Logistic Regression,feature_457,0,15,0.0
+L1 Logistic Regression,feature_458,0,15,0.0
+L1 Logistic Regression,feature_459,0,15,0.0
+L1 Logistic Regression,feature_460,0,15,0.0
+L1 Logistic Regression,feature_462,0,15,0.0
+L1 Logistic Regression,feature_463,0,15,0.0
+L1 Logistic Regression,feature_464,0,15,0.0
+L1 Logistic Regression,feature_465,0,15,0.0
+L1 Logistic Regression,feature_466,0,15,0.0
+L1 Logistic Regression,feature_467,0,15,0.0
+L1 Logistic Regression,feature_470,0,15,0.0
+L1 Logistic Regression,feature_471,0,15,0.0
+L1 Logistic Regression,feature_475,0,15,0.0
+L1 Logistic Regression,feature_476,0,15,0.0
+L1 Logistic Regression,feature_478,0,15,0.0
+L1 Logistic Regression,feature_479,0,15,0.0
+L1 Logistic Regression,feature_480,0,15,0.0
+L1 Logistic Regression,feature_482,0,15,0.0
+L1 Logistic Regression,feature_493,0,15,0.0
+L1 Logistic Regression,feature_495,0,15,0.0
+L1 Logistic Regression,feature_496,0,15,0.0
+L1 Logistic Regression,feature_498,0,15,0.0
+L1 Logistic Regression,feature_499,0,15,0.0
+L1 Logistic Regression,feature_502,0,15,0.0
+L1 Logistic Regression,feature_503,0,15,0.0
+L1 Logistic Regression,feature_504,0,15,0.0
+L1 Logistic Regression,feature_505,0,15,0.0
+L1 Logistic Regression,feature_506,0,15,0.0
+L1 Logistic Regression,feature_507,0,15,0.0
+L1 Logistic Regression,feature_508,0,15,0.0
+L1 Logistic Regression,feature_509,0,15,0.0
+L1 Logistic Regression,feature_510,0,15,0.0
+L1 Logistic Regression,feature_513,0,15,0.0
+L1 Logistic Regression,feature_514,0,15,0.0
+L1 Logistic Regression,feature_515,0,15,0.0
+L1 Logistic Regression,feature_516,0,15,0.0
+L1 Logistic Regression,feature_517,0,15,0.0
+L1 Logistic Regression,feature_518,0,15,0.0
+L1 Logistic Regression,feature_520,0,15,0.0
+L1 Logistic Regression,feature_521,0,15,0.0
+L1 Logistic Regression,feature_522,0,15,0.0
+L1 Logistic Regression,feature_523,0,15,0.0
+L1 Logistic Regression,feature_524,0,15,0.0
+L1 Logistic Regression,feature_525,0,15,0.0
+L1 Logistic Regression,feature_527,0,15,0.0
+L1 Logistic Regression,feature_528,0,15,0.0
+L1 Logistic Regression,feature_529,0,15,0.0
+L1 Logistic Regression,feature_530,0,15,0.0
+L1 Logistic Regression,feature_531,0,15,0.0
+L1 Logistic Regression,feature_532,0,15,0.0
+L1 Logistic Regression,feature_533,0,15,0.0
+L1 Logistic Regression,feature_534,0,15,0.0
+L1 Logistic Regression,feature_535,0,15,0.0
+L1 Logistic Regression,feature_536,0,15,0.0
+L1 Logistic Regression,feature_537,0,15,0.0
+L1 Logistic Regression,feature_538,0,15,0.0
+L1 Logistic Regression,feature_539,0,15,0.0
+L1 Logistic Regression,feature_540,0,15,0.0
+L1 Logistic Regression,feature_541,0,15,0.0
+L1 Logistic Regression,feature_544,0,15,0.0
+L1 Logistic Regression,feature_546,0,15,0.0
+L1 Logistic Regression,feature_547,0,15,0.0
+L1 Logistic Regression,feature_551,0,15,0.0
+L1 Logistic Regression,feature_552,0,15,0.0
+L1 Logistic Regression,feature_553,0,15,0.0
+L1 Logistic Regression,feature_554,0,15,0.0
+L1 Logistic Regression,feature_555,0,15,0.0
+L1 Logistic Regression,feature_556,0,15,0.0
+L1 Logistic Regression,feature_557,0,15,0.0
+L1 Logistic Regression,feature_559,0,15,0.0
+L1 Logistic Regression,feature_560,0,15,0.0
+L1 Logistic Regression,feature_565,0,15,0.0
+L1 Logistic Regression,feature_566,0,15,0.0
+L1 Logistic Regression,feature_573,0,15,0.0
+L1 Logistic Regression,feature_575,0,15,0.0
+L1 Logistic Regression,feature_576,0,15,0.0
+L1 Logistic Regression,feature_577,0,15,0.0
+L1 Logistic Regression,feature_580,0,15,0.0
+L1 Logistic Regression,feature_581,0,15,0.0
+L1 Logistic Regression,feature_583,0,15,0.0
+L1 Logistic Regression,feature_584,0,15,0.0
+L1 Logistic Regression,feature_586,0,15,0.0
+L1 Logistic Regression,feature_587,0,15,0.0
+L1 Logistic Regression,feature_590,0,15,0.0

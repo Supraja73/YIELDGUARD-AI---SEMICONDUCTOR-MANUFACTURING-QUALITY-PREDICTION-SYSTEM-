@@ -1,0 +1,6 @@
+.root { display: inline-flex; align-items: center; min-height: 1.4rem; padding: 0 var(--yg-space-2); border: 1px solid var(--yg-line-strong); border-radius: var(--yg-radius-xs); font-size: var(--yg-text-xs); font-weight: 500; color: var(--yg-text-muted); white-space: nowrap; }
+.ok { color: var(--yg-ok); border-color: var(--yg-teal-dim); background: rgb(85 224 193 / 0.07); }
+.info { color: var(--yg-info); border-color: var(--yg-blue-dim); background: rgb(121 170 255 / 0.07); }
+.warn { color: var(--yg-warn); border-color: rgb(232 169 59 / 0.4); background: rgb(232 169 59 / 0.07); }
+.crit { color: #ff8b9b; border-color: rgb(217 69 90 / 0.5); background: rgb(217 69 90 / 0.08); }
+.idle { }

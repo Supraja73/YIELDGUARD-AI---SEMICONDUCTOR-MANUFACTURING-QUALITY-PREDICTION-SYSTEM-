@@ -1,0 +1,10 @@
+.root { display: inline-flex; align-items: center; gap: var(--yg-space-2); font-size: var(--yg-text-sm); color: var(--yg-text-muted); white-space: nowrap; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--yg-idle); flex: none; }
+.ok { background: var(--yg-ok); }
+.info { background: var(--yg-info); }
+.warn { background: var(--yg-warn); }
+.crit { background: var(--yg-crit); }
+.idle { background: var(--yg-idle); }
+.pulse { animation: pulse 1.6s ease-in-out infinite; }
+@keyframes pulse { 50% { opacity: 0.35; } }
+@media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }

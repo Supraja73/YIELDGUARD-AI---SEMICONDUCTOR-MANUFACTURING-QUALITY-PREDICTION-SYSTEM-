@@ -1,0 +1,95 @@
+/* YieldGuard AI design tokens. Single source of truth: see PROJECT_CONTRACT.md §4. */
+:root {
+  /* Surfaces */
+  --yg-bg: #090e12;
+  --yg-surface: #10181e;
+  --yg-raised: #151f26;
+  --yg-overlay: #1a2630;
+
+  /* Lines */
+  --yg-line: #1f2d36;
+  --yg-line-strong: #2c3e4a;
+
+  /* Text */
+  --yg-text: #edf4f6;
+  --yg-text-muted: #91a4ae;
+  --yg-text-faint: #5f727c;
+
+  /* Accents */
+  --yg-teal: #4fcfb5;
+  --yg-teal-dim: #1d4a47;
+  --yg-blue: #79aaff;
+  --yg-blue-dim: #1f3556;
+
+  /* Status */
+  --yg-ok: #4fcfb5;
+  --yg-info: #79aaff;
+  --yg-warn: #e8a93b;
+  --yg-crit: #d9455a;
+  --yg-idle: #5f727c;
+
+  /* Glass: selective, for nav, floating controls and key panels only */
+  --yg-glass-bg: rgb(14 22 28 / 0.62);
+  --yg-glass-bg-strong: rgb(11 18 23 / 0.8);
+  --yg-glass-border: 1px solid rgb(180 215 225 / 0.1);
+  --yg-glass-blur: blur(16px) saturate(1.15);
+  --yg-glass-shadow: 0 1px 0 rgb(255 255 255 / 0.05) inset, 0 18px 40px rgb(0 0 0 / 0.38);
+
+  /* Photographic layers: scrims that keep text readable over imagery */
+  --yg-scrim-left: linear-gradient(90deg, rgb(9 14 18 / 0.94) 0%, rgb(9 14 18 / 0.72) 42%, rgb(9 14 18 / 0.2) 100%);
+  --yg-scrim-bottom: linear-gradient(180deg, rgb(9 14 18 / 0) 40%, var(--yg-bg) 100%);
+
+  /* Typography */
+  --yg-font-sans: 'Instrument Sans Variable', 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --yg-font-mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --yg-text-xs: 0.75rem;
+  --yg-text-sm: 0.8125rem;
+  --yg-text-base: 0.9375rem;
+  --yg-text-lg: 1.125rem;
+  --yg-text-xl: 1.5rem;
+  --yg-text-2xl: 2.125rem;
+  --yg-text-3xl: 3rem;
+
+  /* Spacing (4px base) */
+  --yg-space-1: 0.25rem;
+  --yg-space-2: 0.5rem;
+  --yg-space-3: 0.75rem;
+  --yg-space-4: 1rem;
+  --yg-space-5: 1.5rem;
+  --yg-space-6: 2rem;
+  --yg-space-7: 3rem;
+  --yg-space-8: 4.5rem;
+
+  /* Borders and radii: deliberately small and tiered */
+  --yg-border: 1px solid var(--yg-line);
+  --yg-border-strong: 1px solid var(--yg-line-strong);
+  --yg-radius-xs: 2px;
+  --yg-radius-sm: 4px;
+  --yg-radius-md: 6px;
+
+  /* Elevation */
+  --yg-shadow-raised: 0 1px 0 rgb(255 255 255 / 0.03) inset, 0 1px 2px rgb(0 0 0 / 0.4);
+  --yg-shadow-overlay: 0 12px 32px rgb(0 0 0 / 0.55), 0 0 0 1px var(--yg-line-strong);
+
+  /* Focus */
+  --yg-focus-ring: 0 0 0 2px var(--yg-bg), 0 0 0 4px var(--yg-blue);
+
+  /* Motion */
+  --yg-dur-fast: 120ms;
+  --yg-dur-base: 200ms;
+  --yg-dur-slow: 360ms;
+  --yg-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  /* Layout */
+  --yg-sidebar-w: 15rem;
+  --yg-topbar-h: 3.5rem;
+  --yg-content-max: 84rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --yg-dur-fast: 0ms;
+    --yg-dur-base: 0ms;
+    --yg-dur-slow: 0ms;
+  }
+}

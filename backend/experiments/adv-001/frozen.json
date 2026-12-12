@@ -1,0 +1,59 @@
+{
+  "frozenAt": "2026-11-08T12:42:23.167064+00:00",
+  "experimentId": "adv-001",
+  "legacyVersion": "secom-rf-7d1448b7",
+  "selectedModel": "rf|r0_median|cw|min_samples_leaf=3,n_estimators=300",
+  "replacesLegacy": false,
+  "decisionReason": "No candidate met the preregistered replacement criterion (Nadeau-Bengio corrected one-sided p < 0.1). Top candidate 'rank_avg|et|r0_median|none|max_features=0.05,min_samples_leaf=3,n_estimators=300+rf|r0_median|smote|max_features=0.2,min_samples_leaf=5,n_estimators=300+xgb|rn_native|cw|colsample_bytree=0.5,learning_rate=0.03,max_depth=2,subsample=0.8' achieved AP 0.252 vs legacy 0.210 (+0.041), but corrected SE is 0.034 giving p = 0.123 >= 0.1. Per preregistered protocol: Retain legacy model 'rf|r0_median|cw|min_samples_leaf=3,n_estimators=300' as active production model.",
+  "topCandidate": {
+    "name": "rank_avg|et|r0_median|none|max_features=0.05,min_samples_leaf=3,n_estimators=300+rf|r0_median|smote|max_features=0.2,min_samples_leaf=5,n_estimators=300+xgb|rn_native|cw|colsample_bytree=0.5,learning_rate=0.03,max_depth=2,subsample=0.8",
+    "apMean": 0.2515892750037587,
+    "pOneSided": 0.1231703676154331,
+    "bootstrapCi95": [
+      -0.030101395961113324,
+      0.05464617100528477
+    ]
+  },
+  "threshold": 0.11251966666666667,
+  "thresholdPolicy": "f2",
+  "policyMetricsDev": {
+    "threshold": 0.11251966666666667,
+    "recall": 0.5783132530120482,
+    "precision": 0.16783216783216784,
+    "specificity": 0.7965811965811965,
+    "f1": 0.26016260162601623,
+    "f2": 0.3883495145631068,
+    "tp": 48,
+    "fp": 238,
+    "fn": 35,
+    "tn": 932,
+    "cost": 588.0,
+    "flaggedFraction": 0.22825219473264166,
+    "recallFoldSd": 0.09667157063372989,
+    "precisionFoldSd": 0.027177914334482935
+  },
+  "holdoutRowsSha256": "78d989f2dfcb9c345a05f83bf166e61baa854e935f0a634ee1e685ec03cbab5f",
+  "seed": 42,
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1"
+  },
+  "config": {
+    "seed": 42,
+    "cv_splits": 5,
+    "cv_repeats": 3,
+    "nested_outer_splits": 5,
+    "nested_inner_splits": 3,
+    "bootstrap_resamples": 2000,
+    "cost_fn": 10.0,
+    "cost_fp": 1.0,
+    "f_beta": 2.0,
+    "min_recall_target": 0.6,
+    "replace_alpha": 0.1,
+    "ensemble_min_gain_se": 1.0,
+    "time_budget_s": 255
+  }
+}

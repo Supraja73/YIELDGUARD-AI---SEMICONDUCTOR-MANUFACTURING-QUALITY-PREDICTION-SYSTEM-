@@ -1,0 +1,20 @@
+.root { min-height: 100%; }
+.column { margin-left: var(--yg-sidebar-w); transition: margin-left var(--yg-dur-base) var(--yg-ease); min-height: 100vh; display: flex; flex-direction: column; min-width: 0; overflow-x: clip; }
+
+/* Layered environment: graphite base, a photographic band that fades out below the fold,
+   an engineering grid, fine grain, and a vignette. Each page group picks its own photo crop. */
+.main { flex: 1; position: relative; isolation: isolate; background-color: var(--yg-bg); }
+.backdrop { position: absolute; inset: 0 0 auto 0; height: 34rem; z-index: -2; pointer-events: none; overflow: hidden; -webkit-mask-image: linear-gradient(180deg, #000 30%, transparent 100%); mask-image: linear-gradient(180deg, #000 30%, transparent 100%); }
+.grid { position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: 0.55; background-image: linear-gradient(rgb(31 45 54 / 0.7) 1px, transparent 1px), linear-gradient(90deg, rgb(31 45 54 / 0.7) 1px, transparent 1px); background-size: 48px 48px; background-position: -1px -1px; -webkit-mask-image: radial-gradient(ellipse 90% 70% at 50% 0%, #000 20%, transparent 80%); mask-image: radial-gradient(ellipse 90% 70% at 50% 0%, #000 20%, transparent 80%); }
+.main::after { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: 0.05; mix-blend-mode: overlay; background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .6 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+.inner { position: relative; max-width: var(--yg-content-max); margin: 0 auto; padding: var(--yg-space-6) var(--yg-space-5) var(--yg-space-8); }
+@media (max-width: 52rem) {
+  .column { margin-left: 0; }
+  .inner { padding: var(--yg-space-5) var(--yg-space-4) var(--yg-space-7); }
+  .backdrop { height: 22rem; }
+}
+
+.page { animation: page-in var(--yg-dur-base) var(--yg-ease) both; }
+@keyframes page-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .page { animation: none; } }
+@media (max-width: 52rem) { .column { transition: none; } }

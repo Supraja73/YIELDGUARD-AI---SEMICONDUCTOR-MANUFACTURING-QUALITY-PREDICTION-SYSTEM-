@@ -1,0 +1,8 @@
+.wrap { border: var(--yg-border); border-radius: var(--yg-radius-md); background: var(--yg-surface); overflow: hidden; }
+.scroll { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; font-size: var(--yg-text-sm); }
+.table th { text-align: left; font-weight: 500; color: var(--yg-text-muted); padding: var(--yg-space-3) var(--yg-space-4); border-bottom: var(--yg-border-strong); white-space: nowrap; background: var(--yg-raised); }
+.table td { padding: var(--yg-space-3) var(--yg-space-4); border-bottom: var(--yg-border); }
+.table tbody tr:last-child td { border-bottom: 0; }
+.table tbody tr:hover { background: rgb(255 255 255 / 0.02); }
+.right { text-align: right !important; }

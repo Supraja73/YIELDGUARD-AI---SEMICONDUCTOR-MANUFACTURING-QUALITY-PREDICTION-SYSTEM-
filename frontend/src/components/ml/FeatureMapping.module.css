@@ -1,0 +1,5 @@
+.list { list-style: none; margin: 0; padding: 0; border: var(--yg-border); border-radius: var(--yg-radius-sm); }
+.item { display: flex; justify-content: space-between; align-items: center; gap: var(--yg-space-3); padding: var(--yg-space-2) var(--yg-space-4); border-bottom: var(--yg-border); font-size: var(--yg-text-sm); }
+.item:last-child { border-bottom: 0; }
+.select { min-height: 2rem; max-width: 55%; background: var(--yg-surface); border: var(--yg-border-strong); border-radius: var(--yg-radius-sm); padding: 0 var(--yg-space-2); font-size: var(--yg-text-sm); }
+.select:focus-visible { border-color: var(--yg-blue); }

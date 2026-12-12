@@ -1,0 +1,276 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: var(--yg-space-5);
+  padding: var(--yg-space-5) var(--yg-space-6);
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--yg-space-2);
+}
+
+.headerTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--yg-space-3);
+}
+
+.titleGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.title {
+  font-size: var(--yg-text-2xl);
+  font-weight: 600;
+  color: var(--yg-text);
+  margin: 0;
+}
+
+.subtitle {
+  color: var(--yg-text-muted);
+  font-size: var(--yg-text-sm);
+  margin: 0;
+}
+
+.modelSelectWrap {
+  display: flex;
+  align-items: center;
+  gap: var(--yg-space-2);
+}
+
+.selectLabel {
+  font-size: var(--yg-text-xs);
+  color: var(--yg-text-muted);
+  font-weight: 600;
+  font-family: var(--yg-font-mono);
+  text-transform: uppercase;
+}
+
+.modelSelect {
+  padding: 6px 12px;
+  border-radius: var(--yg-radius-xs);
+  border: var(--yg-border);
+  background: var(--yg-surface);
+  color: var(--yg-text);
+  font: inherit;
+  font-size: var(--yg-text-sm);
+  cursor: pointer;
+}
+
+.modelSelect:focus-visible {
+  border-color: var(--yg-teal);
+  outline: none;
+}
+
+/* Compact Metrics Summary */
+.metricsGrid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: var(--yg-space-3);
+}
+
+.metricCard {
+  background: var(--yg-surface);
+  border: var(--yg-border);
+  border-radius: var(--yg-radius-sm);
+  padding: var(--yg-space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--yg-space-1);
+  box-shadow: var(--yg-shadow-raised);
+}
+
+.metricLabel {
+  font-size: var(--yg-text-xs);
+  color: var(--yg-text-muted);
+  font-family: var(--yg-font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.metricValue {
+  font-size: var(--yg-text-xl);
+  font-weight: 600;
+  color: var(--yg-text);
+  font-family: var(--yg-font-mono);
+}
+
+.metricSub {
+  font-size: var(--yg-text-xs);
+  color: var(--yg-text-faint);
+}
+
+/* Charts & Matrix Row */
+.chartsRow {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: var(--yg-space-5);
+}
+
+.card {
+  background: var(--yg-surface);
+  border: var(--yg-border);
+  border-radius: var(--yg-radius-md);
+  padding: var(--yg-space-5);
+  box-shadow: var(--yg-shadow-raised);
+  display: flex;
+  flex-direction: column;
+  gap: var(--yg-space-4);
+}
+
+.cardTitle {
+  font-size: var(--yg-text-base);
+  font-weight: 600;
+  color: var(--yg-text);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0;
+}
+
+/* Confusion Matrix */
+.matrixGrid {
+  display: grid;
+  grid-template-columns: 100px 1fr 1fr;
+  grid-template-rows: auto 1fr 1fr;
+  gap: var(--yg-space-2);
+  align-items: center;
+  text-align: center;
+  font-family: var(--yg-font-mono);
+  font-size: var(--yg-text-sm);
+}
+
+.matrixCell {
+  padding: var(--yg-space-4);
+  border-radius: var(--yg-radius-xs);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cellTn {
+  background: rgba(85, 224, 193, 0.08);
+  border: 1px solid rgba(85, 224, 193, 0.25);
+}
+
+.cellFp {
+  background: rgba(232, 169, 59, 0.08);
+  border: 1px solid rgba(232, 169, 59, 0.25);
+}
+
+.cellFn {
+  background: rgba(217, 69, 90, 0.08);
+  border: 1px solid rgba(217, 69, 90, 0.25);
+}
+
+.cellTp {
+  background: rgba(85, 224, 193, 0.15);
+  border: 1px solid var(--yg-teal);
+}
+
+.chartContainer {
+  height: 240px;
+  width: 100%;
+}
+
+.curveToggleBtn {
+  background: transparent;
+  border: var(--yg-border);
+  padding: 4px 10px;
+  border-radius: var(--yg-radius-xs);
+  cursor: pointer;
+  font-size: var(--yg-text-xs);
+  font-family: inherit;
+  transition: all var(--yg-dur-fast) var(--yg-ease);
+}
+
+.curveToggleBtnActive {
+  background: var(--yg-overlay);
+  border-color: var(--yg-teal);
+  color: var(--yg-teal);
+  font-weight: 600;
+}
+
+/* Model Comparison Section */
+.comparisonSection {
+  background: var(--yg-surface);
+  border: var(--yg-border);
+  border-radius: var(--yg-radius-md);
+  padding: var(--yg-space-5);
+  box-shadow: var(--yg-shadow-raised);
+  display: flex;
+  flex-direction: column;
+  gap: var(--yg-space-3);
+}
+
+.tableWrap {
+  overflow-x: auto;
+  border-radius: var(--yg-radius-xs);
+  border: var(--yg-border);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--yg-text-sm);
+  text-align: left;
+}
+
+.table th {
+  padding: var(--yg-space-3) var(--yg-space-4);
+  background: var(--yg-raised);
+  color: var(--yg-text-muted);
+  font-size: var(--yg-text-xs);
+  font-family: var(--yg-font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: var(--yg-border);
+}
+
+.table td {
+  padding: var(--yg-space-3) var(--yg-space-4);
+  border-bottom: var(--yg-border);
+  color: var(--yg-text);
+  font-family: var(--yg-font-mono);
+  font-size: var(--yg-text-sm);
+}
+
+.table tr:last-child td {
+  border-bottom: 0;
+}
+
+.tableRowActive {
+  background: rgba(85, 224, 193, 0.04);
+}
+
+.tableRowClickable {
+  cursor: pointer;
+  transition: background var(--yg-dur-fast) var(--yg-ease);
+}
+
+.tableRowClickable:hover {
+  background: var(--yg-overlay);
+}
+
+@media (max-width: 1024px) {
+  .metricsGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .chartsRow {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .metricsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

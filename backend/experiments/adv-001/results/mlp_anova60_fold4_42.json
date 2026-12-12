@@ -1,0 +1,37 @@
+{
+  "experiment": "MLP + ANOVA SAFS 60%",
+  "fold": 4,
+  "trainSamples": 1003,
+  "testSamples": 250,
+  "selectedFeatures": 56,
+  "ap": 0.09512904135374944,
+  "auc": 0.625534188034188,
+  "f2": {
+    "threshold": 0.1258383798387537,
+    "tp": 5,
+    "fp": 61,
+    "fn": 11,
+    "tn": 173,
+    "precision": 0.07575757575757576,
+    "recall": 0.3125,
+    "f1": 0.12195121951219512,
+    "f2": 0.19230769230769232,
+    "balancedAccuracy": 0.5259081196581197,
+    "gmean": 0.48066238128890926
+  },
+  "cost": {
+    "threshold": 0.14616216615798694,
+    "tp": 4,
+    "fp": 48,
+    "fn": 12,
+    "tn": 186,
+    "precision": 0.07692307692307693,
+    "recall": 0.25,
+    "f1": 0.11764705882352941,
+    "f2": 0.1724137931034483,
+    "balancedAccuracy": 0.5224358974358974,
+    "gmean": 0.4457779141208643
+  },
+  "fitSeconds": 0.57,
+  "holdoutAccessed": false
+}

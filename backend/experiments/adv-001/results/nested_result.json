@@ -1,0 +1,85 @@
+{
+  "outerFolds": 5,
+  "procedureAp": [
+    0.28252509686088095,
+    0.19543883525143296,
+    0.21212022330028496,
+    0.18657173559933765,
+    0.11039707627426987
+  ],
+  "innerBestAp": [
+    0.19901573208622134,
+    0.21891482384908909,
+    0.2071049011481838,
+    0.24096048655046778,
+    0.22459673023334806
+  ],
+  "winners": [
+    "rank_avg|et|r0_median|none|max_features=0.05,min_samples_leaf=3,n_estimators=300+rf|r0_median|smote|max_features=0.2,min_samples_leaf=5,n_estimators=300+xgb|rn_native|cw|colsample_bytree=0.5,learning_rate=0.03,max_depth=2,subsample=0.8",
+    "rf|r0_median|smote|max_features=0.2,min_samples_leaf=5,n_estimators=300",
+    "stacking|svm|r0_median|cw|C=0.3,gamma_mult=0.25+xgb|rn_native|cw|colsample_bytree=0.5,learning_rate=0.03,max_depth=2,subsample=0.8+et|r0_median|none|max_features=0.05,min_samples_leaf=3,n_estimators=300",
+    "rank_avg|et|r0_median|none|max_features=0.05,min_samples_leaf=3,n_estimators=300+rf|r0_median|smote|max_features=0.2,min_samples_leaf=5,n_estimators=300+xgb|rn_native|cw|colsample_bytree=0.5,learning_rate=0.03,max_depth=2,subsample=0.8",
+    "rf|r0_median|smote|max_features=0.2,min_samples_leaf=5,n_estimators=300"
+  ],
+  "procedureApMean": 0.1974105934572413,
+  "innerBestApMean": 0.218118534773462,
+  "selectionOptimism": 0.020707941316220696,
+  "procedureAucMean": 0.7312625691302161,
+  "procedure_f2": {
+    "tp": 51,
+    "fp": 324,
+    "fn": 32,
+    "tn": 846,
+    "precision": 0.136,
+    "recall": 0.6144578313253012,
+    "f1": 0.22270742358078605,
+    "f2": 0.36067892503536064,
+    "balancedAccuracy": 0.6687673772011121,
+    "gmean": 0.6665585330900938
+  },
+  "legacy_f2": {
+    "tp": 47,
+    "fp": 337,
+    "fn": 36,
+    "tn": 833,
+    "precision": 0.12239583333333333,
+    "recall": 0.5662650602409639,
+    "f1": 0.2012847965738758,
+    "f2": 0.32821229050279327,
+    "balancedAccuracy": 0.639115436103388,
+    "gmean": 0.6349498904656392
+  },
+  "procedure_cost": {
+    "tp": 44,
+    "fp": 264,
+    "fn": 39,
+    "tn": 906,
+    "precision": 0.14285714285714285,
+    "recall": 0.5301204819277109,
+    "f1": 0.2250639386189258,
+    "f2": 0.34374999999999994,
+    "balancedAccuracy": 0.6522397281433426,
+    "gmean": 0.6407055116605658
+  },
+  "legacy_cost": {
+    "tp": 41,
+    "fp": 225,
+    "fn": 42,
+    "tn": 945,
+    "precision": 0.15413533834586465,
+    "recall": 0.4939759036144578,
+    "f1": 0.23495702005730662,
+    "f2": 0.3428093645484949,
+    "balancedAccuracy": 0.6508341056533827,
+    "gmean": 0.6316490620073415
+  },
+  "legacyApMean": 0.21687520551790826,
+  "legacyAucMean": 0.7616295877325289,
+  "legacyAp": [
+    0.2665627180078583,
+    0.18851816339916294,
+    0.3260464258629862,
+    0.19829425914218138,
+    0.10495446117735259
+  ]
+}

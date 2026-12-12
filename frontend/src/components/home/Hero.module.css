@@ -1,0 +1,30 @@
+.root { --px: 0; --py: 0; position: relative; display: grid; grid-template-columns: minmax(0, 1fr); min-height: 38rem; background: var(--yg-surface); border: var(--yg-border); border-radius: var(--yg-radius-md); overflow: hidden; isolation: isolate; }
+.stage { position: absolute; inset: 0 0 0 40%; z-index: 1; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 18%); mask-image: linear-gradient(90deg, transparent 0, #000 18%); }
+.copy { position: relative; z-index: 2; align-self: end; max-width: 40rem; display: flex; flex-direction: column; gap: var(--yg-space-5); padding: var(--yg-space-8) var(--yg-space-6) var(--yg-space-6); pointer-events: none; }
+.copy > * { pointer-events: auto; }
+.label { display: flex; align-items: center; gap: var(--yg-space-3); font-family: var(--yg-font-mono); font-size: var(--yg-text-xs); letter-spacing: 0.12em; text-transform: uppercase; color: var(--yg-teal); }
+.rule { width: 2rem; height: 1px; background: var(--yg-teal); }
+.title { font-size: clamp(2.4rem, 1.1rem + 3.8vw, 4.4rem); font-weight: 500; letter-spacing: -0.035em; line-height: 1.02; text-wrap: balance; }
+.lead { max-width: 46ch; color: var(--yg-text-muted); font-size: var(--yg-text-lg); line-height: 1.5; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--yg-space-3); }
+.status { color: var(--yg-text-faint); }
+
+.marker { position: absolute; z-index: 2; margin: 0; display: flex; align-items: center; gap: var(--yg-space-2); font-family: var(--yg-font-mono); font-size: 0.6875rem; color: var(--yg-text-faint); pointer-events: none; }
+.markerTop { top: var(--yg-space-5); right: var(--yg-space-5); }
+.markerMid { top: calc(var(--yg-space-5) + 1.5rem); right: var(--yg-space-5); }
+.cross { position: relative; width: 11px; height: 11px; }
+.cross::before, .cross::after { content: ''; position: absolute; background: var(--yg-teal); }
+.cross::before { left: 5px; top: 0; width: 1px; height: 11px; }
+.cross::after { top: 5px; left: 0; height: 1px; width: 11px; }
+.ping { position: relative; width: 7px; height: 7px; border-radius: 50%; background: var(--yg-teal); }
+.ping::after { content: ''; position: absolute; inset: -5px; border-radius: 50%; border: 1px solid var(--yg-teal); opacity: 0; animation: ping 3.2s var(--yg-ease) infinite; }
+@keyframes ping { 0% { transform: scale(0.4); opacity: 0.9; } 70%, 100% { transform: scale(1.5); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .ping::after { animation: none; } }
+
+@media (max-width: 68rem) {
+  .root { min-height: 0; grid-template-rows: 25rem auto; }
+  .stage { position: relative; inset: auto; grid-row: 1; -webkit-mask-image: none; mask-image: none; }
+  .copy { grid-row: 2; align-self: start; padding: var(--yg-space-5); gap: var(--yg-space-4); }
+  .markerMid { display: none; }
+  .markerTop { top: var(--yg-space-3); right: var(--yg-space-3); }
+}

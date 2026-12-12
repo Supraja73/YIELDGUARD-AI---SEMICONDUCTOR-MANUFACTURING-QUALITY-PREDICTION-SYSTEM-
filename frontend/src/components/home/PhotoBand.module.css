@@ -1,0 +1,1 @@
+.root { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: var(--yg-space-4); padding: var(--yg-space-7) 0; border-top: var(--yg-border); }

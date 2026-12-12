@@ -1,0 +1,13 @@
+.wrap { display: grid; gap: var(--yg-space-3); }
+.table { border-collapse: separate; border-spacing: 4px; width: 100%; table-layout: fixed; font-size: var(--yg-text-sm); }
+.table th { font-weight: 500; color: var(--yg-text-muted); padding: var(--yg-space-1) var(--yg-space-2); text-align: center; }
+.table th[scope='row'] { text-align: right; width: 22%; }
+.failRow { color: var(--yg-text) !important; }
+.axis { font-size: var(--yg-text-xs); text-transform: uppercase; letter-spacing: 0.08em; }
+.cell { display: table-cell; padding: var(--yg-space-4); border-radius: var(--yg-radius-sm); border: var(--yg-border); text-align: center; background: var(--yg-bg); }
+.count { display: block; font-size: var(--yg-text-xl); font-weight: 500; }
+.pct { display: block; font-size: 0.6875rem; color: var(--yg-text-muted); margin-top: 2px; }
+.good { background: rgb(85 224 193 / 0.1); border-color: var(--yg-teal-dim); }
+.bad { background: rgb(217 69 90 / 0.08); border-color: rgb(217 69 90 / 0.35); }
+.neutral { background: var(--yg-bg); }
+.legend { margin: 0; font-size: var(--yg-text-xs); color: var(--yg-text-faint); }

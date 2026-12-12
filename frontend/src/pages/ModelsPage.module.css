@@ -1,0 +1,119 @@
+.link {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--yg-teal);
+  font-family: inherit;
+  font-size: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.link[aria-pressed='true'] {
+  color: var(--yg-text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.modelCell {
+  display: flex;
+  align-items: center;
+  gap: var(--yg-space-2);
+  flex-wrap: wrap;
+}
+
+.modelName {
+  font-weight: 600;
+  color: var(--yg-text);
+}
+
+.selectBtn {
+  background: var(--yg-raised);
+  border: var(--yg-border);
+  border-radius: var(--yg-radius-xs);
+  padding: 4px 10px;
+  color: var(--yg-teal);
+  font-family: inherit;
+  font-size: var(--yg-text-xs);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--yg-dur-fast) var(--yg-ease);
+}
+
+.selectBtn:hover {
+  background: var(--yg-overlay);
+  border-color: var(--yg-teal);
+  color: var(--yg-text);
+}
+
+.selectBtnActive {
+  background: var(--yg-overlay);
+  border-color: var(--yg-teal);
+  color: var(--yg-teal);
+  font-weight: 600;
+}
+
+.selectedGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--yg-space-4);
+}
+
+.detailItem {
+  display: flex;
+  flex-direction: column;
+  gap: var(--yg-space-1);
+}
+
+.detailLabel {
+  font-size: var(--yg-text-xs);
+  color: var(--yg-text-muted);
+  font-family: var(--yg-font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.detailValue {
+  font-size: var(--yg-text-sm);
+  color: var(--yg-text);
+  line-height: 1.4;
+}
+
+.detailValueMono {
+  font-size: var(--yg-text-sm);
+  color: var(--yg-text);
+  font-family: var(--yg-font-mono);
+}
+
+.metricsRow {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: var(--yg-space-3);
+  flex-wrap: wrap;
+  padding-top: var(--yg-space-3);
+  border-top: var(--yg-border);
+}
+
+.metricPill {
+  background: var(--yg-raised);
+  border: var(--yg-border);
+  border-radius: var(--yg-radius-xs);
+  padding: var(--yg-space-2) var(--yg-space-3);
+  display: flex;
+  align-items: center;
+  gap: var(--yg-space-2);
+}
+
+.metricPillLabel {
+  font-size: var(--yg-text-xs);
+  color: var(--yg-text-muted);
+  font-family: var(--yg-font-mono);
+}
+
+.metricPillValue {
+  font-size: var(--yg-text-sm);
+  font-weight: 600;
+  color: var(--yg-teal);
+  font-family: var(--yg-font-mono);
+}

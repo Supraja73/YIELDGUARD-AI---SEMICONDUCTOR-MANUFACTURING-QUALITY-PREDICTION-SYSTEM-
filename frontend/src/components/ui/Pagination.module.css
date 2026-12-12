@@ -1,0 +1,7 @@
+.root { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--yg-space-3); padding: var(--yg-space-3) var(--yg-space-4); border-top: var(--yg-border); font-size: var(--yg-text-sm); color: var(--yg-text-muted); }
+.range { margin: 0; }
+.controls { display: flex; align-items: center; gap: var(--yg-space-1); }
+.page { padding: 0 var(--yg-space-2); }
+.btn { display: grid; place-items: center; width: 2rem; height: 2rem; background: transparent; border: var(--yg-border-strong); border-radius: var(--yg-radius-sm); color: var(--yg-text); transition: background var(--yg-dur-fast) var(--yg-ease); }
+.btn:hover:not(:disabled) { background: var(--yg-raised); }
+.btn:disabled { opacity: 0.35; }

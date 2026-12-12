@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+.env.local
+*.local
+__pycache__
+.venv
+.pytest_cache
+backend/data/raw/
+backend/data/provenance.json
+backend/artifacts/
+deploy/htpasswd

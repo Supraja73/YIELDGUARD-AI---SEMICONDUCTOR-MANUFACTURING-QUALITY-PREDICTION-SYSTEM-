@@ -1,0 +1,9 @@
+.root { width: min(26rem, calc(100vw - 2rem)); padding: var(--yg-space-5); background: var(--yg-overlay); color: var(--yg-text); border: 0; border-radius: var(--yg-radius-md); box-shadow: var(--yg-shadow-overlay); }
+.root::backdrop { background: rgb(4 8 10 / 0.72); }
+.title { font-size: var(--yg-text-lg); margin-bottom: var(--yg-space-2); }
+.text { color: var(--yg-text-muted); font-size: var(--yg-text-sm); }
+.actions { display: flex; justify-content: flex-end; gap: var(--yg-space-2); margin-top: var(--yg-space-5); }
+
+.root[open] { animation: dialog-in var(--yg-dur-base) var(--yg-ease); }
+@keyframes dialog-in { from { opacity: 0; transform: translateY(6px) scale(0.985); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .root[open] { animation: none; } }

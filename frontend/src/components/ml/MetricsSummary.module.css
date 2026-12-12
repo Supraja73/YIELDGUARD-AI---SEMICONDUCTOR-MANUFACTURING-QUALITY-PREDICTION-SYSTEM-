@@ -1,0 +1,2 @@
+.lead { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: var(--yg-space-5); }
+.rest { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: var(--yg-space-4); padding-top: var(--yg-space-4); border-top: var(--yg-border); }

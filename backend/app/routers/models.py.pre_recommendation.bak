@@ -1,0 +1,50 @@
+from fastapi import APIRouter, Depends, Query
+
+from ..deps import get_registry
+from ..schemas import EvaluationOut, ModelOut
+from ..services.registry import ModelRegistry
+
+router = APIRouter(tags=["models"])
+
+
+def model_out(reg: ModelRegistry, version: str) -> dict:
+    m = reg.manifest(version)
+    ev = reg.evaluation(version)
+    return {
+        "version": m["version"], "family": m["family"], "label": m["label"], "selectedFinal": m["selectedFinal"], "status": reg.status(m),
+        "config": m["config"], "trainedAt": m["trainedAt"], "evaluatedAt": ev["evaluatedAt"], "evaluationDatasetId": ev["datasetId"],
+        "features": m["features"], "preprocessing": m["preprocessing"], "threshold": m["threshold"],
+        "probabilityCalibrated": m["probabilityCalibrated"], "explanationSupported": m["explanationSupported"],
+        "maxMissingFraction": m.get("maxMissingFraction"), "metrics": ev["metrics"],
+        "validationGate": m.get("validationGate"), "thresholdPolicy": m.get("thresholdPolicy"),
+    }
+
+
+@router.get("/models", response_model=list[ModelOut])
+def list_models(reg: ModelRegistry = Depends(get_registry)):
+    """All registered model versions. Status comes from the registry (candidate, validated, active), never from metrics."""
+    return [model_out(reg, v) for v in reg.versions()]
+
+
+@router.get("/models/{version}", response_model=ModelOut)
+def get_model(version: str, reg: ModelRegistry = Depends(get_registry)):
+    return model_out(reg, version)
+
+
+@router.get("/models/{version}/evaluation", response_model=EvaluationOut)
+def get_evaluation(version: str, reg: ModelRegistry = Depends(get_registry)):
+    """The saved hold-out evaluation report, exactly as written by the training run."""
+    return reg.evaluation(version)
+
+
+@router.get("/metrics")
+def metrics(version: str | None = Query(None), reg: ModelRegistry = Depends(get_registry)):
+    """Metrics from the saved evaluation reports. `version` filters to one model; otherwise all versions are returned."""
+    versions = [version] if version else reg.versions()
+    out = []
+    for v in versions:
+        m, ev = reg.manifest(v), reg.evaluation(v)
+        out.append({"version": v, "status": reg.status(m), "datasetId": ev["datasetId"], "evaluatedAt": ev["evaluatedAt"], "threshold": ev["threshold"],
+                    "sampleCount": ev["sampleCount"], "failureCount": ev["failureCount"], "metrics": ev["metrics"], "accuracy": ev.get("accuracy"),
+                    "confusion": ev["confusion"], "confidenceIntervals95": ev.get("confidenceIntervals95"), "reportSha256": m["evaluationSha256"]})
+    return {"activeModel": reg.active(), "source": "saved evaluation reports", "models": out}

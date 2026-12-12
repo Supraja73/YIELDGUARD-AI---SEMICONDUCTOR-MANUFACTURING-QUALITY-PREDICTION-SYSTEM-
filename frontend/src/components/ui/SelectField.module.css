@@ -1,0 +1,6 @@
+.root { display: grid; gap: var(--yg-space-1); min-width: 0; }
+.label { font-size: var(--yg-text-xs); color: var(--yg-text-muted); }
+.select { min-height: 2.25rem; max-width: 100%; background: var(--yg-surface); border: var(--yg-border-strong); border-radius: var(--yg-radius-sm); padding: 0 var(--yg-space-3); font-size: var(--yg-text-sm); }
+.select:focus-visible { border-color: var(--yg-blue); }
+.select:disabled { opacity: 0.5; }
+.hint { margin: 0; font-size: var(--yg-text-xs); color: var(--yg-text-faint); }

@@ -1,0 +1,10 @@
+.root { position: absolute; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+.light { position: absolute; inset: -10%; background: radial-gradient(60% 70% at 72% 45%, rgb(85 224 193 / 0.07), transparent 70%), radial-gradient(40% 50% at 10% 100%, rgb(121 170 255 / 0.06), transparent 70%); transform: translate3d(calc(var(--px, 0) * -10px), calc(var(--py, 0) * -8px), 0); }
+.traces { position: absolute; inset: auto 0 0 0; width: 100%; height: 55%; fill: none; stroke: var(--yg-teal); stroke-opacity: 0.16; stroke-width: 1; vector-effect: non-scaling-stroke; transform: translate3d(calc(var(--px, 0) * 6px), calc(var(--py, 0) * 4px), 0); }
+.traces path { vector-effect: non-scaling-stroke; }
+.runner { fill: var(--yg-teal); stroke: none; opacity: 0.8; }
+.reg { position: absolute; width: 14px; height: 14px; border: 0 solid var(--yg-line-strong); }
+.tl { top: 12px; left: 12px; border-top-width: 1px; border-left-width: 1px; }
+.tr { top: 12px; right: 12px; border-top-width: 1px; border-right-width: 1px; }
+.bl { bottom: 12px; left: 12px; border-bottom-width: 1px; border-left-width: 1px; }
+.br { bottom: 12px; right: 12px; border-bottom-width: 1px; border-right-width: 1px; }

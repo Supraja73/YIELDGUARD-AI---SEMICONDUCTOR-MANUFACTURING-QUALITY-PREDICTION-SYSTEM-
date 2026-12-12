@@ -1,0 +1,6 @@
+.stack { display: grid; gap: var(--yg-space-4); max-width: 48rem; }
+.section { display: flex; justify-content: space-between; align-items: center; gap: var(--yg-space-5); flex-wrap: wrap; padding: var(--yg-space-5); background: var(--yg-surface); border: var(--yg-border); border-radius: var(--yg-radius-md); }
+.h { font-size: var(--yg-text-base); }
+.p { color: var(--yg-text-muted); font-size: var(--yg-text-sm); margin-top: var(--yg-space-1); max-width: 52ch; }
+.row { display: flex; align-items: center; gap: var(--yg-space-4); flex-wrap: wrap; }
+.done { color: var(--yg-ok); font-size: var(--yg-text-sm); margin-top: var(--yg-space-2); }

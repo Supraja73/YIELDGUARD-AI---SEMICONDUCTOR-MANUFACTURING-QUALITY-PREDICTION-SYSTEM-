@@ -1,0 +1,9 @@
+.root { display: flex; flex-wrap: wrap; gap: var(--yg-space-3); align-items: center; }
+.field { position: relative; display: inline-flex; align-items: center; gap: var(--yg-space-2); }
+.searchIcon { position: absolute; left: var(--yg-space-3); color: var(--yg-text-faint); pointer-events: none; }
+.input, .select { min-height: 2.25rem; background: var(--yg-surface); border: var(--yg-border-strong); border-radius: var(--yg-radius-sm); padding: 0 var(--yg-space-3); font-size: var(--yg-text-sm); }
+.input { padding-left: 2.1rem; min-width: min(16rem, 100%); }
+.input::placeholder { color: var(--yg-text-faint); }
+.input:focus-visible, .select:focus-visible { border-color: var(--yg-blue); }
+.input:disabled, .select:disabled { opacity: 0.5; }
+.selectLabel { color: var(--yg-text-muted); font-size: var(--yg-text-sm); }

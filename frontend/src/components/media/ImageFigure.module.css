@@ -1,0 +1,6 @@
+.root { margin: 0; }
+.frame { position: relative; width: 100%; overflow: hidden; background: var(--yg-raised); border: var(--yg-border); border-radius: var(--yg-radius-sm); }
+.frame img { display: block; width: 100%; height: 100%; object-fit: cover; filter: saturate(0.85) contrast(1.02); }
+.failed { position: absolute; inset: 0; display: grid; place-items: center; padding: var(--yg-space-4); text-align: center; color: var(--yg-text-muted); font-size: var(--yg-text-sm); }
+.caption { margin-top: var(--yg-space-2); font-family: var(--yg-font-mono); font-size: var(--yg-text-xs); color: var(--yg-text-faint); }
+.caption a { color: var(--yg-text-muted); text-decoration: underline; text-underline-offset: 2px; }

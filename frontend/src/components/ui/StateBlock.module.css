@@ -1,0 +1,6 @@
+.root { display: flex; flex-direction: column; align-items: center; text-align: center; gap: var(--yg-space-2); padding: var(--yg-space-7) var(--yg-space-5); }
+.icon { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border: var(--yg-border-strong); border-radius: var(--yg-radius-sm); color: var(--yg-text-muted); margin-bottom: var(--yg-space-2); }
+.crit { color: var(--yg-crit); border-color: var(--yg-crit); }
+.title { font-size: var(--yg-text-lg); }
+.text { max-width: 44ch; color: var(--yg-text-muted); font-size: var(--yg-text-sm); }
+.action { margin-top: var(--yg-space-3); }

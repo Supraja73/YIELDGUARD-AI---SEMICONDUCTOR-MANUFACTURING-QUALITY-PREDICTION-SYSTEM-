@@ -1,0 +1,5 @@
+.root { display: flex; justify-content: space-between; align-items: flex-end; gap: var(--yg-space-4); flex-wrap: wrap; padding-bottom: var(--yg-space-5); margin-bottom: var(--yg-space-5); border-bottom: var(--yg-border); }
+.title { font-size: var(--yg-text-2xl); }
+.summary { color: var(--yg-text-muted); max-width: 60ch; margin-top: var(--yg-space-2); }
+.actions { display: flex; gap: var(--yg-space-2); }
+@media (max-width: 52rem) { .title { font-size: var(--yg-text-xl); } }

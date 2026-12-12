@@ -1,0 +1,19 @@
+# Pinned to the versions the test suite and training run were executed with.
+# uvicorn[standard] extras are intentionally omitted; plain uvicorn is sufficient behind nginx.
+numpy==2.5.4
+pandas==3.1.0
+scipy==1.18.1
+scikit-learn==1.9.1
+skops==0.16.0
+shap==0.54.1
+joblib==1.6.0
+fastapi==0.161.1
+uvicorn==0.54.0
+pydantic==2.14.1
+pydantic-settings==2.16.1
+SQLAlchemy==2.1.6
+alembic==1.20.1
+psycopg==3.3.6
+psycopg-binary==3.3.6
+python-multipart==0.0.32
+starlette==1.9.0

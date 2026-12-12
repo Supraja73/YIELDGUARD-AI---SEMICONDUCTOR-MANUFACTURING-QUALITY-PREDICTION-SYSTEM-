@@ -1,0 +1,14 @@
+/* Shared layout primitives for the prediction workflow. */
+.stack { display: grid; gap: var(--yg-space-4); min-width: 0; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--yg-space-3); }
+.rowBetween { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--yg-space-3); }
+.metrics { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: var(--yg-space-4); }
+.kv { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: var(--yg-space-1) var(--yg-space-4); font-size: var(--yg-text-sm); }
+.kv dt { color: var(--yg-text-muted); }
+.kv dd { margin: 0; text-align: right; font-family: var(--yg-font-mono); overflow-wrap: anywhere; }
+.muted { color: var(--yg-text-muted); font-size: var(--yg-text-sm); }
+.faint { color: var(--yg-text-faint); font-size: var(--yg-text-xs); }
+.h3 { font-size: var(--yg-text-base); }
+.list { margin: 0; padding-left: var(--yg-space-4); color: var(--yg-text-muted); font-size: var(--yg-text-sm); display: grid; gap: var(--yg-space-1); }
+.input { min-height: 2.25rem; background: var(--yg-surface); border: var(--yg-border-strong); border-radius: var(--yg-radius-sm); padding: 0 var(--yg-space-3); font-size: var(--yg-text-sm); width: 6rem; }
+.input:focus-visible { border-color: var(--yg-blue); }

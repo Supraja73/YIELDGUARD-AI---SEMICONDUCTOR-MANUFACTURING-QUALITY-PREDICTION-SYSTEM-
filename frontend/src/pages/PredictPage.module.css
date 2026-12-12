@@ -1,0 +1,8 @@
+.layout { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: var(--yg-space-5); align-items: start; }
+.main { display: grid; gap: var(--yg-space-5); min-width: 0; }
+.stack { display: grid; gap: var(--yg-space-5); min-width: 0; }
+.side { position: sticky; top: calc(var(--yg-topbar-h) + var(--yg-space-4)); max-height: calc(100vh - var(--yg-topbar-h) - var(--yg-space-6)); overflow: auto; min-width: 0; }
+@media (max-width: 72rem) {
+  .layout { grid-template-columns: minmax(0, 1fr); }
+  .side { position: static; max-height: none; overflow: visible; }
+}

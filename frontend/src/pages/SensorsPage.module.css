@@ -1,0 +1,18 @@
+.cols { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: var(--yg-space-5); align-items: start; }
+.tableWrap { overflow: auto; border: var(--yg-border); border-radius: var(--yg-radius-sm); max-height: 24rem; }
+.table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: var(--yg-text-sm); }
+.table th, .table td { padding: var(--yg-space-2) var(--yg-space-3); text-align: right; white-space: nowrap; border-bottom: var(--yg-border); }
+.table th:first-child, .table td:first-child { text-align: left; position: sticky; left: 0; background: var(--yg-surface); }
+.table th { position: sticky; top: 0; background: var(--yg-raised); color: var(--yg-text-muted); font-weight: 500; z-index: 1; }
+.table th:first-child { z-index: 2; background: var(--yg-raised); }
+.active td { background: rgb(85 224 193 / 0.06) !important; }
+.link { background: none; border: 0; padding: 0; color: var(--yg-teal); font-family: var(--yg-font-mono); font-size: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.link[aria-pressed='true'] { color: var(--yg-text); }
+.corr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: var(--yg-space-5); align-items: start; }
+.corrList { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.corrItem { width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) 5rem 3.2rem; gap: var(--yg-space-3); align-items: center; padding: var(--yg-space-2) var(--yg-space-3); background: transparent; border: 1px solid transparent; border-radius: var(--yg-radius-sm); text-align: left; font-size: var(--yg-text-sm); transition: background var(--yg-dur-fast) var(--yg-ease); }
+.corrItem:hover { background: var(--yg-raised); }
+.corrItem[aria-pressed='true'] { background: var(--yg-raised); border-color: var(--yg-line-strong); }
+.bar { height: 6px; background: var(--yg-line); border-radius: 3px; overflow: hidden; display: block; }
+.bar span { display: block; height: 100%; }
+@media (max-width: 72rem) { .cols, .corr { grid-template-columns: minmax(0, 1fr); } }

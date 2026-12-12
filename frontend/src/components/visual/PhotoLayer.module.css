@@ -1,0 +1,13 @@
+.root { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+.root picture, .root img { display: block; width: 100%; height: 100%; }
+.root img { object-fit: cover; object-position: var(--pos, 50% 50%); }
+.scrim { position: absolute; inset: 0; }
+
+.hero img { filter: saturate(0.8) contrast(1.05) brightness(0.8); }
+.hero .scrim { background: var(--yg-scrim-left), var(--yg-scrim-bottom); }
+
+.ambient img { filter: saturate(0.55) brightness(0.55) contrast(1.05); opacity: 0.55; }
+.ambient .scrim { background: linear-gradient(180deg, rgb(9 14 18 / 0.35) 0%, var(--yg-bg) 92%); }
+
+.blur img { filter: blur(26px) saturate(0.7) brightness(0.5); transform: scale(1.15); opacity: 0.6; }
+.blur .scrim { background: rgb(9 14 18 / 0.55); }

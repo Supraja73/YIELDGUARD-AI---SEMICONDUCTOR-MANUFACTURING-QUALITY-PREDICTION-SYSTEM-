@@ -1,0 +1,14 @@
+.wrap { border: var(--yg-border); border-radius: var(--yg-radius-md); background: var(--yg-surface); overflow: hidden; }
+.scroll { overflow: auto; max-height: 26rem; }
+.table { border-collapse: separate; border-spacing: 0; font-size: var(--yg-text-sm); min-width: 100%; }
+.table th, .table td { padding: var(--yg-space-2) var(--yg-space-4); border-bottom: var(--yg-border); white-space: nowrap; text-align: left; background: var(--yg-surface); }
+.table th { position: sticky; top: 0; z-index: 2; background: var(--yg-raised); color: var(--yg-text-muted); font-weight: 500; }
+.table tbody tr { cursor: pointer; }
+.table tbody tr:hover td { background: var(--yg-raised); }
+.selected td { background: rgb(85 224 193 / 0.07) !important; }
+.stickySel { position: sticky; left: 0; z-index: 3; width: 2.5rem; }
+.stickyNum { position: sticky; left: 2.5rem; z-index: 3; border-right: var(--yg-border-strong); }
+th.stickySel, th.stickyNum { z-index: 4; }
+.target { color: var(--yg-teal) !important; }
+.missing { color: var(--yg-text-faint); font-style: italic; }
+.table input[type='radio'] { accent-color: var(--yg-teal); width: 1rem; height: 1rem; }

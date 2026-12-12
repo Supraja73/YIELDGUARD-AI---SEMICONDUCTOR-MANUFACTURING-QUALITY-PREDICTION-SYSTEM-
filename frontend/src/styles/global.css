@@ -1,0 +1,57 @@
+@import './tokens.css';
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+html { color-scheme: dark; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--yg-bg);
+  color: var(--yg-text);
+  font-family: var(--yg-font-sans);
+  font-size: var(--yg-text-base);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+h1, h2, h3, h4, p { margin: 0; }
+h1, h2, h3 { font-weight: 600; letter-spacing: -0.015em; line-height: 1.2; }
+a { color: inherit; text-decoration: none; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:disabled { cursor: not-allowed; }
+:focus { outline: none; }
+:focus-visible { box-shadow: var(--yg-focus-ring); border-radius: var(--yg-radius-sm); }
+::selection { background: var(--yg-teal-dim); color: var(--yg-text); }
+
+.mono, code, kbd { font-family: var(--yg-font-mono); font-feature-settings: 'zero' 1; }
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+.skip-link {
+  position: fixed; left: var(--yg-space-3); top: -4rem; z-index: 100;
+  background: var(--yg-teal); color: #04100d; padding: var(--yg-space-2) var(--yg-space-3);
+  border-radius: var(--yg-radius-sm); font-weight: 600;
+}
+.skip-link:focus { top: var(--yg-space-3); }
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: var(--yg-line-strong); border-radius: 5px; border: 2px solid var(--yg-bg); }
+::-webkit-scrollbar-track { background: transparent; }
+
+.yg-spin { animation: yg-spin 0.9s linear infinite; }
+@keyframes yg-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .yg-spin { animation: none; } }
+
+/* Selective glass surface. Use for navigation, floating controls and key panels, not every card. */
+.yg-glass {
+  background: var(--yg-glass-bg);
+  -webkit-backdrop-filter: var(--yg-glass-blur);
+  backdrop-filter: var(--yg-glass-blur);
+  border: var(--yg-glass-border);
+  box-shadow: var(--yg-glass-shadow);
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .yg-glass { background: var(--yg-glass-bg-strong); }
+}

@@ -1,0 +1,37 @@
+{
+  "experiment": "MLP Original Features",
+  "fold": 4,
+  "trainSamples": 1003,
+  "testSamples": 250,
+  "selectedFeatures": 590,
+  "ap": 0.09869785072008351,
+  "auc": 0.6164529914529915,
+  "f2": {
+    "threshold": 0.03784500976339843,
+    "tp": 9,
+    "fp": 80,
+    "fn": 7,
+    "tn": 154,
+    "precision": 0.10112359550561797,
+    "recall": 0.5625,
+    "f1": 0.17142857142857143,
+    "f2": 0.29411764705882354,
+    "balancedAccuracy": 0.610309829059829,
+    "gmean": 0.608434308444476
+  },
+  "cost": {
+    "threshold": 0.12145053789663787,
+    "tp": 4,
+    "fp": 37,
+    "fn": 12,
+    "tn": 197,
+    "precision": 0.0975609756097561,
+    "recall": 0.25,
+    "f1": 0.14035087719298248,
+    "f2": 0.19047619047619047,
+    "balancedAccuracy": 0.545940170940171,
+    "gmean": 0.45877018807904846
+  },
+  "fitSeconds": 0.33,
+  "holdoutAccessed": false
+}

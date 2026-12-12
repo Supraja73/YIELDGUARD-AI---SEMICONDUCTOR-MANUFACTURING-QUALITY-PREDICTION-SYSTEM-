@@ -1,0 +1,111 @@
+{
+  "legacyVersion": "secom-rf-7d1448b7",
+  "findings": [
+    {
+      "area": "label mapping",
+      "status": "OK",
+      "detail": "raw '1' -> failure (104 of 1,567); model.classes_ = [0, 1] so predict_proba[:, 1] is the failure score; out-of-fold AUC 0.743 with the stored labels vs 0.257 if they were flipped, so scores point in the right direction; inference marks 'fail' when score >= threshold; CSV export writes 1 / -1 consistently",
+      "data": {
+        "classes": [
+          0,
+          1
+        ],
+        "auc": 0.7434249819791989,
+        "aucIfFlipped": 0.2565750180208011
+      }
+    },
+    {
+      "area": "train/test split",
+      "status": "OK",
+      "detail": "1253 train / 314 test rows, disjoint, no identical feature rows across the split; stratified (train 83 fail, test 21 fail)"
+    },
+    {
+      "area": "train vs hold-out distribution",
+      "status": "OK",
+      "detail": "adversarial validation (classify which rows are hold-out, features only): AUC 0.511; 0.5 means indistinguishable. A random split of one process should sit near 0.5",
+      "data": {
+        "adversarialAuc": 0.5105148916485784
+      }
+    },
+    {
+      "area": "temporal stability (dev rows only)",
+      "status": "WARNING",
+      "detail": "train on the first 70% of development rows by time, test on the last 30%: AP 0.093, AUC 0.581 (last-30% failure rate 0.061) versus random-split CV AP 0.210; early-vs-late feature drift AUC 0.989. A random split can be optimistic if behaviour drifts",
+      "data": {
+        "temporal": {
+          "ap": 0.09265498643314181,
+          "auc": 0.5808597117871659
+        },
+        "randomCvAp": 0.21045284640881193,
+        "earlyLateDriftAuc": 0.989422353768893,
+        "lastThirtyFailureRate": 0.061170212765957445
+      }
+    },
+    {
+      "area": "constant / near-constant features",
+      "status": "INFO",
+      "detail": "116 constant columns (removed by the legacy pipeline, leaving 474); 126 further columns have one value in >=98% of rows and 122 in >=99%; 0 all-missing columns; legacy pipeline kept the rest unscaled (fine for trees)"
+    },
+    {
+      "area": "missingness",
+      "status": "INFO",
+      "detail": "506 columns have some missing values, 24 over 50%; per-row missing fraction alone gives AUC 0.455 for failure; 0 of 52 testable missing-flags have |AUC-0.5| > 0.10 (expect a few by chance with 52 comparisons). The legacy pipeline used median imputation without missing-value indicators, so any information in WHERE values are missing was discarded",
+      "data": {
+        "rowMissingAuc": 0.45453609309030996,
+        "columnsWithFlagSignal": 0,
+        "testable": 52
+      }
+    },
+    {
+      "area": "overfitting",
+      "status": "INFO",
+      "detail": "in-sample (dev) AP 1.000 / AUC 1.000 versus cross-validated AP 0.210 / AUC 0.743: the forest memorises the training rows, as expected for 300 deep trees. The relevant number is the out-of-fold score, which the legacy run used for every decision",
+      "data": {
+        "inSample": {
+          "ap": 1.0,
+          "auc": 1.0
+        }
+      }
+    },
+    {
+      "area": "class weights",
+      "status": "OK",
+      "detail": "random forest used class_weight='balanced_subsample' (inverse-frequency weights recomputed per tree bootstrap); it was one of four weighting variants compared in CV and was best, so the weighting itself is not an error"
+    },
+    {
+      "area": "threshold",
+      "status": "WARNING",
+      "detail": "threshold 0.0784 came from minimising an ASSUMED 10:1 cost on out-of-fold scores of a sigmoid-calibrated forest. It flagged 22.5% of training-fold samples (recall 0.57) but 15.6% of hold-out samples, because scores from a model refit on all data are on a slightly different scale than out-of-fold scores. The cost ratio is not a measured plant cost, and the threshold was never compared with F2 or recall-targeted policies"
+    },
+    {
+      "area": "probability calibration",
+      "status": "INFO",
+      "detail": "sigmoid calibration lowered out-of-fold Brier slightly (training-fold ECE 0.014, hold-out ECE 0.036); with 83 positives it cannot be verified precisely, which is why the score is not labelled calibrated"
+    },
+    {
+      "area": "hyper-parameter tuning",
+      "status": "WARNING",
+      "detail": "only 15 candidates in four families, tiny grids, and a fixed preprocessing recipe (median imputation + constant removal). Fold-to-fold SD of AP is about 0.049; the Nadeau-Bengio corrected standard error of a CV mean difference is about 0.031, so the AP differences among the non-baseline candidates (0.137 to 0.210, spread 0.074) are mostly within noise. Never searched: SVM, ExtraTrees, XGBoost, LightGBM, missing indicators, correlation filtering, resampling, ensembles",
+      "data": {
+        "foldSd": 0.04855820006870723,
+        "correctedSe": 0.030710902259051907
+      }
+    },
+    {
+      "area": "feature ordering",
+      "status": "OK",
+      "detail": "manifest feature order equals feature_001..feature_590 (file column order); the API builds vectors in manifest order regardless of request order (covered by tests)"
+    },
+    {
+      "area": "data provenance",
+      "status": "WARNING",
+      "detail": "the SECOM files come from a GitHub copy because UCI was unreachable from the sandbox; they match the documented structure (and re-downloading after a sandbox reset reproduced the same sha256 values) but byte equality with UCI is unproven (docs/DATASET.md)"
+    }
+  ],
+  "summary": {
+    "problems": 0,
+    "warnings": 4,
+    "seconds": 18.8,
+    "conclusion": "No leakage, label-mapping or split error was found. The weak performance is mainly a hard, low-signal problem (about 83 development failures) combined with a narrow search: one preprocessing recipe, a small grid and an assumed-cost threshold."
+  }
+}
